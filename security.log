@@ -1,0 +1,526 @@
+2026-01-14 21:20:19,973 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 21:20:19,973 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 21:28:42,559 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 21:28:42,559 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 21:30:17,425 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 21:30:17,425 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 21:30:50,720 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 21:30:50,720 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 21:37:21,426 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 21:37:21,426 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 21:37:23,661 - INFO - 127.0.0.1 - - [14/Jan/2026 21:37:23] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:37:23,663 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.118, MAC=ff:ff:ff:aa:aa:dd, порт=631
+2026-01-14 21:37:26,727 - INFO - 127.0.0.1 - - [14/Jan/2026 21:37:26] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:37:26,728 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.110, MAC=dd:dd:ff:ee:dd:dd, порт=631
+2026-01-14 21:37:30,151 - INFO - 127.0.0.1 - - [14/Jan/2026 21:37:30] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:37:30,152 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.120, MAC=ee:dd:dd:cc:bb:ff, порт=631
+2026-01-14 21:37:33,354 - INFO - 127.0.0.1 - - [14/Jan/2026 21:37:33] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:37:33,356 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.119, MAC=ee:bb:cc:ff:bb:cc, порт=631
+2026-01-14 21:44:04,394 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 21:44:04,394 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 21:47:16,638 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 21:47:16,638 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 21:47:34,679 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 21:47:34,680 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 21:47:41,737 - INFO - 127.0.0.1 - - [14/Jan/2026 21:47:41] "GET / HTTP/1.1" 200 -
+2026-01-14 21:47:43,905 - INFO - 127.0.0.1 - - [14/Jan/2026 21:47:43] "GET /whitelist HTTP/1.1" 200 -
+2026-01-14 21:47:47,650 - INFO - 127.0.0.1 - - [14/Jan/2026 21:47:47] "POST /api/remove_from_whitelist HTTP/1.1" 200 -
+2026-01-14 21:47:48,550 - INFO - 127.0.0.1 - - [14/Jan/2026 21:47:48] "GET /whitelist HTTP/1.1" 200 -
+2026-01-14 21:47:50,744 - INFO - 127.0.0.1 - - [14/Jan/2026 21:47:50] "POST /api/remove_from_whitelist HTTP/1.1" 200 -
+2026-01-14 21:47:51,725 - INFO - 127.0.0.1 - - [14/Jan/2026 21:47:51] "GET /whitelist HTTP/1.1" 200 -
+2026-01-14 21:47:53,632 - INFO - 127.0.0.1 - - [14/Jan/2026 21:47:53] "POST /api/remove_from_whitelist HTTP/1.1" 200 -
+2026-01-14 21:47:54,055 - INFO - 127.0.0.1 - - [14/Jan/2026 21:47:54] "GET /whitelist HTTP/1.1" 200 -
+2026-01-14 21:47:55,257 - INFO - 127.0.0.1 - - [14/Jan/2026 21:47:55] "GET / HTTP/1.1" 200 -
+2026-01-14 21:47:56,302 - INFO - 127.0.0.1 - - [14/Jan/2026 21:47:56] "GET /firewall HTTP/1.1" 200 -
+2026-01-14 21:47:58,290 - INFO - 127.0.0.1 - - [14/Jan/2026 21:47:58] "GET / HTTP/1.1" 200 -
+2026-01-14 21:47:59,552 - INFO - 127.0.0.1 - - [14/Jan/2026 21:47:59] "GET /logs HTTP/1.1" 200 -
+2026-01-14 21:48:01,271 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:01] "GET / HTTP/1.1" 200 -
+2026-01-14 21:48:02,696 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:02] "GET /pending HTTP/1.1" 200 -
+2026-01-14 21:48:05,066 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:05] "POST /api/allow_device HTTP/1.1" 200 -
+2026-01-14 21:48:05,793 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:05] "GET /pending HTTP/1.1" 200 -
+2026-01-14 21:48:08,110 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:08] "POST /api/block_device HTTP/1.1" 200 -
+2026-01-14 21:48:09,557 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:09] "GET /pending HTTP/1.1" 200 -
+2026-01-14 21:48:14,379 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:14] "GET / HTTP/1.1" 200 -
+2026-01-14 21:48:15,736 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:15] "GET /whitelist HTTP/1.1" 200 -
+2026-01-14 21:48:18,507 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:18] "POST /api/remove_from_whitelist HTTP/1.1" 200 -
+2026-01-14 21:48:19,098 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:19] "GET /whitelist HTTP/1.1" 200 -
+2026-01-14 21:48:20,566 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:20] "POST /api/remove_from_whitelist HTTP/1.1" 200 -
+2026-01-14 21:48:20,949 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:20] "GET /whitelist HTTP/1.1" 200 -
+2026-01-14 21:48:42,008 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:42] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:48:42,009 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.213, MAC=14:c6:55:f4:79:91, порт=631
+2026-01-14 21:48:45,271 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:45] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:48:45,274 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.112, MAC=ff:ee:ee:ee:ff:ff, порт=631
+2026-01-14 21:48:47,951 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:47] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:48:47,952 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.108, MAC=ff:ee:cc:bb:ff:bb, порт=631
+2026-01-14 21:48:54,663 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:54] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:48:54,664 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.115, MAC=ff:aa:bb:cc:dd:ff, порт=631
+2026-01-14 21:48:57,889 - INFO - 127.0.0.1 - - [14/Jan/2026 21:48:57] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:48:57,891 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.102, MAC=bb:dd:bb:cc:dd:cc, порт=631
+2026-01-14 21:49:01,899 - INFO - 127.0.0.1 - - [14/Jan/2026 21:49:01] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:49:01,904 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.103, MAC=ff:bb:aa:bb:ff:dd, порт=631
+2026-01-14 21:49:05,281 - INFO - 127.0.0.1 - - [14/Jan/2026 21:49:05] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:49:05,284 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.164, MAC=7b:bc:e4:9e:84:c1, порт=631
+2026-01-14 21:49:07,654 - INFO - 127.0.0.1 - - [14/Jan/2026 21:49:07] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:49:07,656 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.110, MAC=cc:bb:dd:cc:aa:ee, порт=631
+2026-01-14 21:49:18,556 - INFO - 127.0.0.1 - - [14/Jan/2026 21:49:18] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:49:18,558 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.103, MAC=ee:dd:ee:aa:ee:aa, порт=631
+2026-01-14 21:49:22,083 - INFO - 127.0.0.1 - - [14/Jan/2026 21:49:22] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:49:22,085 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.106, MAC=bb:cc:aa:dd:cc:dd, порт=631
+2026-01-14 21:49:25,121 - INFO - 127.0.0.1 - - [14/Jan/2026 21:49:25] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:49:25,121 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.107, MAC=ff:cc:cc:dd:dd:dd, порт=631
+2026-01-14 21:49:28,929 - INFO - 127.0.0.1 - - [14/Jan/2026 21:49:28] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:49:28,930 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.107, MAC=bb:ee:dd:aa:dd:bb, порт=631
+2026-01-14 21:49:40,747 - INFO - 127.0.0.1 - - [14/Jan/2026 21:49:40] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:49:40,749 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.199, MAC=8d:8c:ed:90:d8:c6, порт=631
+2026-01-14 21:49:46,493 - INFO - 127.0.0.1 - - [14/Jan/2026 21:49:46] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:49:46,494 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.182, MAC=d0:89:18:20:8a:52, порт=631
+2026-01-14 21:49:48,936 - INFO - 127.0.0.1 - - [14/Jan/2026 21:49:48] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:49:48,937 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.118, MAC=ff:bb:cc:aa:cc:ee, порт=631
+2026-01-14 21:49:54,939 - INFO - 127.0.0.1 - - [14/Jan/2026 21:49:54] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:49:54,941 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.112, MAC=cc:ff:ee:ff:bb:ee, порт=631
+2026-01-14 21:50:03,604 - INFO - 127.0.0.1 - - [14/Jan/2026 21:50:03] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:50:03,607 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.217, MAC=2e:30:e6:68:84:05, порт=631
+2026-01-14 21:59:04,939 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 21:59:04,939 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 21:59:14,869 - INFO - 127.0.0.1 - - [14/Jan/2026 21:59:14] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:59:14,870 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.106, MAC=ff:ee:ff:dd:ff:dd, порт=631
+2026-01-14 21:59:21,947 - INFO - 127.0.0.1 - - [14/Jan/2026 21:59:21] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:59:21,949 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.162, MAC=f5:49:82:32:01:dc, порт=631
+2026-01-14 21:59:35,348 - INFO - 127.0.0.1 - - [14/Jan/2026 21:59:35] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:59:35,350 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.246, MAC=4c:6e:ea:51:d3:0f, порт=631
+2026-01-14 21:59:40,607 - INFO - 127.0.0.1 - - [14/Jan/2026 21:59:40] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:59:40,609 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=bb:cc:cc:cc:ee:ee, порт=631
+2026-01-14 21:59:50,104 - INFO - 127.0.0.1 - - [14/Jan/2026 21:59:50] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 21:59:50,105 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.157, MAC=df:24:b5:ab:54:8b, порт=631
+2026-01-14 22:05:00,027 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 22:05:00,027 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 22:10:01,386 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 22:10:01,386 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 22:16:21,773 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 22:16:21,773 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 22:17:41,941 - INFO - 127.0.0.1 - - [14/Jan/2026 22:17:41] "GET / HTTP/1.1" 200 -
+2026-01-14 22:17:45,836 - INFO - 127.0.0.1 - - [14/Jan/2026 22:17:45] "GET /firewall HTTP/1.1" 200 -
+2026-01-14 22:18:02,081 - INFO - 127.0.0.1 - - [14/Jan/2026 22:18:02] "GET /logs HTTP/1.1" 200 -
+2026-01-14 22:20:16,837 - INFO - 127.0.0.1 - - [14/Jan/2026 22:20:16] "GET / HTTP/1.1" 200 -
+2026-01-14 22:20:19,108 - INFO - 127.0.0.1 - - [14/Jan/2026 22:20:19] "GET /whitelist HTTP/1.1" 200 -
+2026-01-14 22:20:21,065 - INFO - 127.0.0.1 - - [14/Jan/2026 22:20:21] "GET / HTTP/1.1" 200 -
+2026-01-14 22:33:50,531 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 22:33:50,531 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 22:38:45,339 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 22:38:45,339 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 22:39:00,159 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 22:39:00,159 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 22:39:01,961 - INFO - 127.0.0.1 - - [14/Jan/2026 22:39:01] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 22:39:01,962 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.116, MAC=dd:bb:ee:ff:cc:aa, порт=631
+2026-01-14 22:39:09,975 - INFO - 127.0.0.1 - - [14/Jan/2026 22:39:09] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 22:39:09,977 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.196, MAC=3f:0f:62:6e:44:9a, порт=631
+2026-01-14 22:39:14,589 - INFO - 127.0.0.1 - - [14/Jan/2026 22:39:14] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 22:39:14,590 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.115, MAC=aa:bb:ee:aa:aa:cc, порт=631
+2026-01-14 22:39:21,641 - INFO - 127.0.0.1 - - [14/Jan/2026 22:39:21] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 22:39:21,642 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.207, MAC=9d:4e:b0:ce:80:eb, порт=631
+2026-01-14 22:39:28,112 - INFO - 127.0.0.1 - - [14/Jan/2026 22:39:28] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 22:39:28,112 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.246, MAC=c4:84:7a:a9:f1:7c, порт=631
+2026-01-14 22:41:34,294 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 22:41:34,294 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 22:41:37,325 - INFO - 127.0.0.1 - - [14/Jan/2026 22:41:37] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 22:41:37,326 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.112, MAC=ff:cc:bb:ff:ff:cc, порт=631
+2026-01-14 22:41:41,755 - INFO - 127.0.0.1 - - [14/Jan/2026 22:41:41] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-14 22:41:41,757 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.167, MAC=12:82:4f:e7:ef:9b, порт=631
+2026-01-14 22:45:35,678 - ERROR - HTTP_NOTIFICATION_ERROR: HTTPConnectionPool(host='localhost', port=5000): Read timed out. (read timeout=5)
+2026-01-14 22:45:35,678 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.212, MAC=c3:93:5b:6b:89:28, порт=631
+2026-01-15 10:11:54,377 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 10:11:54,377 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 10:15:05,099 - INFO - 127.0.0.1 - - [15/Jan/2026 10:15:05] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:15:05,099 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 10:15:07,116 - INFO - 127.0.0.1 - - [15/Jan/2026 10:15:07] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:15:07,117 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 10:15:13,192 - INFO - 127.0.0.1 - - [15/Jan/2026 10:15:13] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:15:13,194 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 10:15:19,284 - INFO - 127.0.0.1 - - [15/Jan/2026 10:15:19] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:15:19,285 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 10:15:25,373 - INFO - 127.0.0.1 - - [15/Jan/2026 10:15:25] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:15:25,374 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 10:21:01,115 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 10:21:01,115 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 10:23:47,115 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 10:23:47,116 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 10:25:09,615 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 10:25:09,615 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 10:27:00,252 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 10:27:00,252 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 10:27:01,910 - INFO - 127.0.0.1 - - [15/Jan/2026 10:27:01] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:27:01,910 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.154, MAC=aa:5f:10:d2:47:10, порт=631
+2026-01-15 10:27:09,197 - INFO - 127.0.0.1 - - [15/Jan/2026 10:27:09] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:27:09,197 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.225, MAC=b3:c9:1e:bd:4a:cb, порт=631
+2026-01-15 10:27:12,540 - INFO - 127.0.0.1 - - [15/Jan/2026 10:27:12] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:27:12,541 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.110, MAC=aa:dd:ee:ff:cc:cc, порт=631
+2026-01-15 10:27:14,570 - INFO - 127.0.0.1 - - [15/Jan/2026 10:27:14] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:27:14,570 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.111, MAC=cc:dd:dd:aa:dd:cc, порт=631
+2026-01-15 10:27:18,445 - INFO - 127.0.0.1 - - [15/Jan/2026 10:27:18] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:27:18,446 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=dd:bb:bb:ff:cc:dd, порт=631
+2026-01-15 10:34:34,546 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 10:34:34,546 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 10:34:36,097 - INFO - 127.0.0.1 - - [15/Jan/2026 10:34:36] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:34:36,098 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.104, MAC=ee:dd:ee:cc:cc:aa, порт=631
+2026-01-15 10:34:46,167 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 10:34:46,167 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 10:35:07,996 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 10:35:07,996 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 10:35:10,058 - INFO - 127.0.0.1 - - [15/Jan/2026 10:35:10] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:35:10,059 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.225, MAC=d3:1a:b1:a1:9d:5f, порт=631
+2026-01-15 10:35:46,211 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 10:35:46,211 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 10:35:51,432 - INFO - 127.0.0.1 - - [15/Jan/2026 10:35:51] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:35:51,433 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.109, MAC=ff:cc:aa:ff:ff:ee, порт=631
+2026-01-15 10:35:54,183 - INFO - 127.0.0.1 - - [15/Jan/2026 10:35:54] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:35:54,183 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.241, MAC=c3:95:92:4b:59:b8, порт=631
+2026-01-15 10:51:06,740 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 10:51:06,740 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 10:51:22,567 - INFO - 127.0.0.1 - - [15/Jan/2026 10:51:22] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:51:22,568 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.105, MAC=bb:bb:ff:dd:cc:bb, порт=631
+2026-01-15 10:51:25,358 - INFO - 127.0.0.1 - - [15/Jan/2026 10:51:25] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:51:25,358 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.115, MAC=cc:ee:bb:aa:aa:ff, порт=631
+2026-01-15 10:54:17,512 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 10:54:17,512 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 10:56:53,426 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 10:56:53,427 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 10:57:01,746 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 10:57:01,746 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 10:57:44,978 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 10:57:44,978 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 10:58:40,968 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 10:58:40,968 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 10:59:23,602 - INFO - 127.0.0.1 - - [15/Jan/2026 10:59:23] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:59:23,603 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 10:59:25,617 - INFO - 127.0.0.1 - - [15/Jan/2026 10:59:25] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:59:25,617 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 10:59:29,671 - INFO - 127.0.0.1 - - [15/Jan/2026 10:59:29] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:59:29,672 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 10:59:31,693 - INFO - 127.0.0.1 - - [15/Jan/2026 10:59:31] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:59:31,694 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 10:59:37,810 - INFO - 127.0.0.1 - - [15/Jan/2026 10:59:37] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 10:59:37,810 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:04:32,145 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 11:04:32,145 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 11:10:02,804 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 11:10:02,804 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 11:13:54,304 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 11:13:54,304 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 11:14:01,102 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 11:14:01,102 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 11:14:13,910 - INFO - 127.0.0.1 - - [15/Jan/2026 11:14:13] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 11:14:13,910 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.163, MAC=b8:50:0d:84:5a:88, порт=631
+2026-01-15 11:14:19,543 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-15 11:14:19,543 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-15 11:14:22,238 - INFO - 127.0.0.1 - - [15/Jan/2026 11:14:22] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 11:14:22,239 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.195, MAC=3e:b5:d6:04:be:0a, порт=631
+2026-01-15 11:14:25,745 - INFO - 127.0.0.1 - - [15/Jan/2026 11:14:25] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 11:14:25,746 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.105, MAC=ee:bb:cc:bb:ff:aa, порт=631
+2026-01-15 11:14:30,579 - INFO - 127.0.0.1 - - [15/Jan/2026 11:14:30] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 11:14:30,580 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.111, MAC=bb:dd:ff:ee:ee:dd, порт=631
+2026-01-15 11:14:37,557 - INFO - 127.0.0.1 - - [15/Jan/2026 11:14:37] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 11:14:37,558 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.106, MAC=dd:ff:ee:dd:cc:ff, порт=631
+2026-01-15 11:14:42,526 - INFO - 127.0.0.1 - - [15/Jan/2026 11:14:42] "[33mPOST /api/notify HTTP/1.1[0m" 404 -
+2026-01-15 11:14:42,527 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.211, MAC=f4:e6:20:af:b9:46, порт=631
+2026-01-15 11:21:48,689 - INFO - NOTIFICATION: Тестовое уведомление системы
+2026-01-15 11:59:41,830 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:41,842 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:43,842 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:43,856 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:45,861 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:45,874 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:45,887 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:45,898 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:47,904 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:47,916 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:49,918 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:49,931 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:49,943 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:49,954 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:51,968 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:51,979 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:51,995 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:52,007 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:54,016 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:54,030 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:56,042 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:56,057 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:58,055 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:58,066 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:58,078 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 11:59:58,091 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:00,094 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:00,107 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:00,120 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:00,132 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:02,150 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:02,164 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:04,173 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:04,188 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:04,200 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:04,215 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:06,214 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:06,226 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:08,228 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:08,245 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:10,245 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:10,259 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:10,271 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:10,283 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:10,295 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:10,311 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:12,303 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:12,316 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:14,321 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:00:14,335 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:04,042 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:04,058 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:06,053 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:06,067 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:08,067 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:08,081 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:08,097 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:08,110 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:10,119 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:10,134 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:12,139 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:12,153 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:12,165 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:12,177 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:14,179 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:14,192 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:14,204 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:14,217 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:16,219 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:16,231 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:18,239 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:18,251 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:20,256 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:20,268 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:20,280 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:20,293 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:22,292 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:22,304 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:22,317 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:22,334 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:24,329 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:24,342 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:26,349 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:26,362 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:26,374 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:04:26,387 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:43,984 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:43,997 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:45,999 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:46,011 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:48,020 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:48,032 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:48,046 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:48,057 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:50,057 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:50,069 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:52,072 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:52,086 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:52,101 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:52,117 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:54,122 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:54,137 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:54,153 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:54,165 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:56,167 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:56,181 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:58,182 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:06:58,197 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:07:00,194 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:07:00,207 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:07:00,220 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:07:00,233 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:07:02,232 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:07:02,246 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:07:02,259 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:07:02,277 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:07:04,277 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:07:04,290 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:34,107 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:34,121 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:36,122 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:36,138 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:38,144 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:38,158 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:38,171 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:38,183 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:40,182 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:40,198 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:42,203 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:42,218 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:42,234 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:42,250 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:44,245 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:44,259 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:44,271 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:44,284 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:46,291 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:46,308 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:48,309 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:48,322 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:50,326 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:50,340 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:50,354 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:50,368 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:52,375 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:52,388 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:52,408 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:52,423 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:54,435 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:54,450 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:56,459 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:56,473 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:56,489 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:56,502 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:58,496 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:09:58,513 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:00,522 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:00,535 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:02,542 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:02,559 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:02,573 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:02,586 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:02,599 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:02,613 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:04,614 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:04,627 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:06,632 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:06,649 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:08,650 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:08,663 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:08,678 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:08,695 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:10,698 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:10:10,711 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:26:48,147 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:26:48,155 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:26:50,165 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:26:50,177 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:26:52,179 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:26:52,192 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:26:52,205 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:26:52,214 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:36:36,627 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:36:38,664 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:36:40,677 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:39:14,710 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:39:20,796 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:39:24,860 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:39:34,995 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:39:37,009 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:45:21,760 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=172.16.0.100, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:45:23,806 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.50, MAC=00:00:00:00:00:00, порт=631
+2026-01-15 12:45:25,823 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=00:00:00:00:00:00, порт=631

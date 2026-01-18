@@ -1,0 +1,1291 @@
+2026-01-07 18:56:06,190 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.5, MAC=51:61:52:4a:07:1f, порт=515
+2026-01-07 18:56:06,196 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.5, MAC=51:61:52:4a:07:1f, порт=515
+2026-01-07 18:56:24,349 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.42, MAC=12:28:c7:f9:71:15, порт=631
+2026-01-07 18:56:24,359 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.42, MAC=12:28:c7:f9:71:15, порт=631
+2026-01-07 18:56:33,433 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.75, MAC=05:b9:78:06:36:b9, порт=515
+2026-01-07 18:56:33,440 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.75, MAC=05:b9:78:06:36:b9, порт=515
+2026-01-07 19:25:17,180 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.40, MAC=16:0e:aa:e0:d3:ec, порт=515
+2026-01-07 19:25:17,187 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.40, MAC=16:0e:aa:e0:d3:ec, порт=515
+2026-01-07 19:25:20,210 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.189, MAC=e9:a7:97:cf:a3:1f, порт=631
+2026-01-07 19:25:20,217 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.189, MAC=e9:a7:97:cf:a3:1f, порт=631
+2026-01-07 19:25:23,241 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.251, MAC=c8:7a:6d:d8:18:ed, порт=9100
+2026-01-07 19:25:23,249 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.251, MAC=c8:7a:6d:d8:18:ed, порт=9100
+2026-01-12 13:28:47,992 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.245, MAC=58:f5:9f:a7:42:46, порт=9100
+2026-01-12 13:28:47,997 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.245, MAC=58:f5:9f:a7:42:46, порт=9100
+2026-01-12 17:16:00,263 - WARNING - NOTIFICATION: Тестовое уведомление системы
+2026-01-12 17:17:22,345 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Неизвестный ноутбук (192.168.1.200)
+2026-01-12 17:17:24,352 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Смартфон гостя (192.168.1.201)
+2026-01-12 17:17:26,359 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Неизвестное устройство (192.168.1.202)
+2026-01-12 17:40:29,693 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Неизвестный ноутбук (192.168.1.200)
+2026-01-12 17:40:31,700 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Смартфон гостя (192.168.1.201)
+2026-01-12 17:40:33,708 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Неизвестное устройство (192.168.1.202)
+2026-01-13 10:02:01,563 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.190, MAC=de:ce:e6:ec:db:0c, порт=515
+2026-01-13 10:02:01,568 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.190, MAC=de:ce:e6:ec:db:0c, порт=515
+2026-01-13 10:02:07,606 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.188, MAC=33:89:3a:79:6d:a4, порт=9100
+2026-01-13 10:02:07,610 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.188, MAC=33:89:3a:79:6d:a4, порт=9100
+2026-01-13 10:02:14,209 - WARNING - NOTIFICATION: Тестовое уведомление системы
+2026-01-13 10:10:30,510 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.53, MAC=08:05:2d:73:e2:32, порт=631
+2026-01-13 10:10:30,515 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.53, MAC=08:05:2d:73:e2:32, порт=631
+2026-01-13 12:38:12,814 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.223, MAC=d1:f1:9c:2e:78:f5, порт=631
+2026-01-13 12:38:12,822 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.223, MAC=d1:f1:9c:2e:78:f5, порт=631
+2026-01-13 12:38:31,303 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 12:38:31,303 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 12:38:31,303 - INFO -  * Restarting with stat
+2026-01-13 12:38:34,428 - WARNING -  * Debugger is active!
+2026-01-13 12:38:34,428 - INFO -  * Debugger PIN: 392-529-018
+2026-01-13 12:38:41,923 - INFO - 127.0.0.1 - - [13/Jan/2026 12:38:41] "GET / HTTP/1.1" 200 -
+2026-01-13 12:38:45,239 - INFO - 127.0.0.1 - - [13/Jan/2026 12:38:45] "GET /stats HTTP/1.1" 200 -
+2026-01-13 12:38:46,741 - INFO - 127.0.0.1 - - [13/Jan/2026 12:38:46] "GET / HTTP/1.1" 200 -
+2026-01-13 12:38:47,548 - INFO - 127.0.0.1 - - [13/Jan/2026 12:38:47] "GET /logs HTTP/1.1" 200 -
+2026-01-13 12:38:48,533 - INFO - 127.0.0.1 - - [13/Jan/2026 12:38:48] "GET / HTTP/1.1" 200 -
+2026-01-13 12:38:49,267 - INFO - 127.0.0.1 - - [13/Jan/2026 12:38:49] "GET /allowed HTTP/1.1" 200 -
+2026-01-13 12:38:50,451 - INFO - 127.0.0.1 - - [13/Jan/2026 12:38:50] "GET / HTTP/1.1" 200 -
+2026-01-13 12:38:52,549 - INFO - 127.0.0.1 - - [13/Jan/2026 12:38:52] "GET /pending HTTP/1.1" 200 -
+2026-01-13 12:38:53,530 - INFO - 127.0.0.1 - - [13/Jan/2026 12:38:53] "GET / HTTP/1.1" 200 -
+2026-01-13 12:40:54,566 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Неизвестный ноутбук (192.168.1.200)
+2026-01-13 12:40:56,574 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Смартфон гостя (192.168.1.201)
+2026-01-13 12:40:58,584 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Неизвестное устройство (192.168.1.202)
+2026-01-13 13:03:40,262 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.244, MAC=2e:82:61:8c:43:35, порт=9100
+2026-01-13 13:03:40,269 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.244, MAC=2e:82:61:8c:43:35, порт=9100
+2026-01-13 13:03:49,359 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.190, MAC=b7:1d:35:90:ae:10, порт=9100
+2026-01-13 13:03:49,367 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.190, MAC=b7:1d:35:90:ae:10, порт=9100
+2026-01-13 13:03:52,377 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.228, MAC=91:cd:1b:e2:89:a5, порт=515
+2026-01-13 13:03:52,385 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.228, MAC=91:cd:1b:e2:89:a5, порт=515
+2026-01-13 13:04:02,311 - WARNING - NOTIFICATION: Тестовое уведомление системы
+2026-01-13 13:05:42,264 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.43, MAC=64:d3:25:61:34:db, порт=631
+2026-01-13 13:05:42,270 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.43, MAC=64:d3:25:61:34:db, порт=631
+2026-01-13 13:05:48,314 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.67, MAC=b5:4a:d0:26:c5:77, порт=631
+2026-01-13 13:05:48,320 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.67, MAC=b5:4a:d0:26:c5:77, порт=631
+2026-01-13 13:05:51,338 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.14, MAC=df:26:d2:ac:f3:0e, порт=631
+2026-01-13 13:05:51,344 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.14, MAC=df:26:d2:ac:f3:0e, порт=631
+2026-01-13 13:05:57,386 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.188, MAC=33:a6:6c:d8:5e:2a, порт=9100
+2026-01-13 13:05:57,392 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.188, MAC=33:a6:6c:d8:5e:2a, порт=9100
+2026-01-13 13:06:00,410 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.127, MAC=e4:45:0d:b3:a9:ec, порт=9100
+2026-01-13 13:06:00,415 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.127, MAC=e4:45:0d:b3:a9:ec, порт=9100
+2026-01-13 13:06:15,550 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.12, MAC=fd:9d:51:c0:de:d7, порт=515
+2026-01-13 13:06:15,555 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.12, MAC=fd:9d:51:c0:de:d7, порт=515
+2026-01-13 13:06:27,673 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.141, MAC=19:01:86:0e:c7:6c, порт=515
+2026-01-13 13:06:27,681 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.141, MAC=19:01:86:0e:c7:6c, порт=515
+2026-01-13 13:06:39,813 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.85, MAC=50:af:cb:70:76:56, порт=515
+2026-01-13 13:06:39,817 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.85, MAC=50:af:cb:70:76:56, порт=515
+2026-01-13 13:06:45,854 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.218, MAC=f6:6c:78:b5:fc:0b, порт=631
+2026-01-13 13:06:45,861 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.218, MAC=f6:6c:78:b5:fc:0b, порт=631
+2026-01-13 13:06:48,882 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.53, MAC=3c:ad:18:25:ff:e3, порт=631
+2026-01-13 13:06:48,890 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.53, MAC=3c:ad:18:25:ff:e3, порт=631
+2026-01-13 13:12:37,145 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.57, MAC=ab:d2:13:ba:22:e5, порт=515
+2026-01-13 13:12:37,153 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.57, MAC=ab:d2:13:ba:22:e5, порт=515
+2026-01-13 13:12:43,198 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.194, MAC=c7:b9:85:05:24:90, порт=9100
+2026-01-13 13:12:43,204 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.194, MAC=c7:b9:85:05:24:90, порт=9100
+2026-01-13 13:12:52,278 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.4, MAC=cf:a3:81:d3:5e:d7, порт=9100
+2026-01-13 13:12:52,284 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.4, MAC=cf:a3:81:d3:5e:d7, порт=9100
+2026-01-13 13:12:58,343 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.143, MAC=f8:71:3a:b8:6a:76, порт=631
+2026-01-13 13:12:58,351 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.143, MAC=f8:71:3a:b8:6a:76, порт=631
+2026-01-13 13:13:07,460 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.94, MAC=97:f1:8f:9e:d1:80, порт=9100
+2026-01-13 13:13:07,465 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.94, MAC=97:f1:8f:9e:d1:80, порт=9100
+2026-01-13 13:13:16,529 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.252, MAC=49:21:32:b9:43:6c, порт=515
+2026-01-13 13:13:16,535 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.252, MAC=49:21:32:b9:43:6c, порт=515
+2026-01-13 13:13:52,922 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.40, MAC=d0:fb:8f:a9:3d:21, порт=515
+2026-01-13 13:13:52,928 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.40, MAC=d0:fb:8f:a9:3d:21, порт=515
+2026-01-13 13:13:58,979 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.132, MAC=73:d8:84:88:ef:df, порт=9100
+2026-01-13 13:13:58,985 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.132, MAC=73:d8:84:88:ef:df, порт=9100
+2026-01-13 13:14:08,071 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.161, MAC=b5:2b:49:fc:9f:04, порт=9100
+2026-01-13 13:14:08,078 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.161, MAC=b5:2b:49:fc:9f:04, порт=9100
+2026-01-13 13:14:11,098 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.90, MAC=c7:ab:36:8f:65:64, порт=9100
+2026-01-13 13:14:11,105 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.90, MAC=c7:ab:36:8f:65:64, порт=9100
+2026-01-13 13:14:14,126 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.59, MAC=8e:20:0f:b7:96:2c, порт=631
+2026-01-13 13:14:14,133 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.59, MAC=8e:20:0f:b7:96:2c, порт=631
+2026-01-13 13:14:17,153 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.70, MAC=62:77:62:4f:75:5d, порт=515
+2026-01-13 13:14:17,158 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.70, MAC=62:77:62:4f:75:5d, порт=515
+2026-01-13 13:14:23,206 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.82, MAC=0b:60:b2:34:da:99, порт=9100
+2026-01-13 13:14:23,211 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.82, MAC=0b:60:b2:34:da:99, порт=9100
+2026-01-13 13:14:26,241 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.74, MAC=ba:a1:7e:83:19:74, порт=9100
+2026-01-13 13:14:26,246 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.74, MAC=ba:a1:7e:83:19:74, порт=9100
+2026-01-13 13:14:29,271 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.74, MAC=9c:ae:2b:b4:95:28, порт=9100
+2026-01-13 13:14:29,276 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.74, MAC=9c:ae:2b:b4:95:28, порт=9100
+2026-01-13 13:14:32,299 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.92, MAC=52:ec:c1:f8:ad:7e, порт=631
+2026-01-13 13:14:32,305 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.92, MAC=52:ec:c1:f8:ad:7e, порт=631
+2026-01-13 13:14:44,422 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.235, MAC=c5:f8:a7:2c:e2:b2, порт=515
+2026-01-13 13:14:44,429 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.235, MAC=c5:f8:a7:2c:e2:b2, порт=515
+2026-01-13 13:14:59,551 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.71, MAC=19:a2:ee:c8:cd:a6, порт=9100
+2026-01-13 13:14:59,555 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.71, MAC=19:a2:ee:c8:cd:a6, порт=9100
+2026-01-13 13:15:02,582 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.143, MAC=2a:c6:31:ef:bb:2f, порт=631
+2026-01-13 13:15:02,588 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.143, MAC=2a:c6:31:ef:bb:2f, порт=631
+2026-01-13 13:15:51,045 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.143, MAC=42:3c:c5:35:ef:76, порт=9100
+2026-01-13 13:15:51,052 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.143, MAC=42:3c:c5:35:ef:76, порт=9100
+2026-01-13 13:15:54,081 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.76, MAC=62:81:ce:e2:f4:a7, порт=515
+2026-01-13 13:15:54,088 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.76, MAC=62:81:ce:e2:f4:a7, порт=515
+2026-01-13 13:16:12,249 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.248, MAC=fd:7e:89:6b:30:fe, порт=515
+2026-01-13 13:16:12,253 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.248, MAC=fd:7e:89:6b:30:fe, порт=515
+2026-01-13 13:16:27,382 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.71, MAC=08:e0:34:2e:46:9f, порт=9100
+2026-01-13 13:16:27,387 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.71, MAC=08:e0:34:2e:46:9f, порт=9100
+2026-01-13 13:16:39,513 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.47, MAC=d7:58:11:31:09:71, порт=9100
+2026-01-13 13:16:39,522 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.47, MAC=d7:58:11:31:09:71, порт=9100
+2026-01-13 13:18:34,632 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:34,632 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.65, MAC=28:b1:77:6e:17:a4, порт=9100 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:18:34,633 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:34,639 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:34,640 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.65, MAC=28:b1:77:6e:17:a4, порт=9100 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:18:34,640 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:37,664 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:37,664 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.182, MAC=f0:59:aa:d0:4b:97, порт=9100 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:18:37,665 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:37,670 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:37,670 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.182, MAC=f0:59:aa:d0:4b:97, порт=9100 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:18:37,670 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:43,729 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:43,729 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.164, MAC=9d:be:34:93:ea:b1, порт=631 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:18:43,730 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:43,737 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:43,737 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.164, MAC=9d:be:34:93:ea:b1, порт=631 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:18:43,737 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:46,759 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:46,759 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.22, MAC=35:1f:60:50:75:6f, порт=631 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:18:46,760 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:46,766 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:46,766 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.22, MAC=35:1f:60:50:75:6f, порт=631 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:18:46,766 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:52,824 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:52,824 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.78, MAC=bd:38:1f:7c:1d:0a, порт=9100 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:18:52,825 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:52,830 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:52,831 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.78, MAC=bd:38:1f:7c:1d:0a, порт=9100 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:18:52,831 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:58,880 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:58,880 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.72, MAC=19:1b:fc:6a:ab:8b, порт=9100 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:18:58,880 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:58,888 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:18:58,888 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.72, MAC=19:1b:fc:6a:ab:8b, порт=9100 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:18:58,888 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:04,929 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:04,930 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.76, MAC=92:3a:ad:24:48:81, порт=515 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:19:04,930 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:04,937 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:04,937 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.76, MAC=92:3a:ad:24:48:81, порт=515 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:19:04,937 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:20,079 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:20,079 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.59, MAC=ba:67:51:96:72:d6, порт=515 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:19:20,080 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:20,084 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:20,084 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.59, MAC=ba:67:51:96:72:d6, порт=515 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:19:20,085 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:23,112 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:23,113 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.183, MAC=bf:53:1c:dc:72:14, порт=9100 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:19:23,113 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:23,120 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:23,120 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.183, MAC=bf:53:1c:dc:72:14, порт=9100 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:19:23,120 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:29,175 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:29,175 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.192, MAC=61:63:05:2b:97:b1, порт=9100 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:19:29,175 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:29,184 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:29,184 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.192, MAC=61:63:05:2b:97:b1, порт=9100 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:19:29,184 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:56,481 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:56,481 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.234, MAC=5e:f5:dd:b7:1d:05, порт=515 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:19:56,481 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:56,487 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:19:56,487 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.234, MAC=5e:f5:dd:b7:1d:05, порт=515 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:19:56,487 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:20:02,554 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:20:02,554 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.196, MAC=33:88:1d:0c:69:ff, порт=631 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:20:02,555 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:20:02,561 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:20:02,561 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.196, MAC=33:88:1d:0c:69:ff, порт=631 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:20:02,561 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:20:05,584 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:20:05,584 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.232, MAC=dc:1c:7a:3e:74:c0, порт=515 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:20:05,584 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:20:05,591 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:20:05,591 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.232, MAC=dc:1c:7a:3e:74:c0, порт=515 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:20:05,591 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:20:14,656 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:20:14,656 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.64, MAC=86:e5:e7:3b:95:24, порт=515 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:20:14,657 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:20:14,664 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:20:14,664 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.64, MAC=86:e5:e7:3b:95:24, порт=515 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:20:14,665 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:23:39,429 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:23:39,429 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=new:93:76, порт=515 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:23:39,430 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:23:41,439 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:23:41,440 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.201, MAC=new:88:99, порт=631 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:23:41,440 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:23:43,449 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:23:43,450 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.202, MAC=new:68:34, порт=631 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:23:43,450 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:29:42,718 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:29:42,719 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=new:17:53, порт=631 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:29:42,719 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:29:44,727 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:29:44,727 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.201, MAC=new:55:62, порт=9100 (Email не отправлен: module 'config' has no attribute 'EMAIL_FROM')
+2026-01-13 13:29:44,728 - ERROR - Ошибка отправки email: module 'config' has no attribute 'EMAIL_FROM'
+2026-01-13 13:51:22,464 - ERROR - Ошибка отправки email: (535, b'5.7.0 NEOBHODIM parol prilozheniya https://help.mail.ru/mail/security/protection/external / Application password is REQUIRED')
+2026-01-13 13:51:22,465 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=new:20:82, порт=515 (Email не отправлен: (535, b'5.7.0 NEOBHODIM parol prilozheniya https://help.mail.ru/mail/security/protection/external / Application password is REQUIRED'))
+2026-01-13 13:51:24,645 - ERROR - Ошибка отправки email: (535, b'5.7.0 NEOBHODIM parol prilozheniya https://help.mail.ru/mail/security/protection/external / Application password is REQUIRED')
+2026-01-13 14:18:15,392 - ERROR - Ошибка отправки email: (535, b'5.7.0 NEOBHODIM parol prilozheniya https://help.mail.ru/mail/security/protection/external / Application password is REQUIRED')
+2026-01-13 14:18:15,392 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=new:29:63, порт=515 (Email не отправлен: (535, b'5.7.0 NEOBHODIM parol prilozheniya https://help.mail.ru/mail/security/protection/external / Application password is REQUIRED'))
+2026-01-13 14:39:53,241 - ERROR - Ошибка отправки email: (535, b'5.7.0 NEOBHODIM parol prilozheniya https://help.mail.ru/mail/security/protection/external / Application password is REQUIRED')
+2026-01-13 14:39:53,242 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=new:24:46, порт=515 (Email не отправлен: (535, b'5.7.0 NEOBHODIM parol prilozheniya https://help.mail.ru/mail/security/protection/external / Application password is REQUIRED'))
+2026-01-13 14:39:55,393 - ERROR - Ошибка отправки email: (535, b'5.7.0 NEOBHODIM parol prilozheniya https://help.mail.ru/mail/security/protection/external / Application password is REQUIRED')
+2026-01-13 14:39:59,590 - ERROR - Ошибка отправки email: (535, b'5.7.0 NEOBHODIM parol prilozheniya https://help.mail.ru/mail/security/protection/external / Application password is REQUIRED')
+2026-01-13 14:39:59,590 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.201, MAC=new:80:58, порт=9100 (Email не отправлен: (535, b'5.7.0 NEOBHODIM parol prilozheniya https://help.mail.ru/mail/security/protection/external / Application password is REQUIRED'))
+2026-01-13 14:40:02,149 - ERROR - Ошибка отправки email: (535, b'5.7.0 NEOBHODIM parol prilozheniya https://help.mail.ru/mail/security/protection/external / Application password is REQUIRED')
+2026-01-13 14:40:06,255 - ERROR - Ошибка отправки email: (535, b'5.7.0 NEOBHODIM parol prilozheniya https://help.mail.ru/mail/security/protection/external / Application password is REQUIRED')
+2026-01-13 14:40:06,256 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.202, MAC=new:75:60, порт=631 (Email не отправлен: (535, b'5.7.0 NEOBHODIM parol prilozheniya https://help.mail.ru/mail/security/protection/external / Application password is REQUIRED'))
+2026-01-13 14:40:08,499 - ERROR - Ошибка отправки email: (535, b'5.7.0 NEOBHODIM parol prilozheniya https://help.mail.ru/mail/security/protection/external / Application password is REQUIRED')
+2026-01-13 14:41:04,433 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Неизвестный ноутбук (192.168.1.200)
+2026-01-13 14:41:06,443 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Смартфон гостя (192.168.1.201)
+2026-01-13 14:41:08,451 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Неизвестное устройство (192.168.1.202)
+2026-01-13 14:45:36,121 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Неизвестный ноутбук (192.168.1.200)
+2026-01-13 14:45:38,130 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Смартфон гостя (192.168.1.201)
+2026-01-13 14:45:40,140 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Неизвестное устройство (192.168.1.202)
+2026-01-13 15:12:10,766 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.95, MAC=cd:48:e2:09:46:3c, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:12:10,771 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.95, MAC=cd:48:e2:09:46:3c, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:12:16,818 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.14, MAC=1a:dd:4d:cb:8d:42, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:12:16,823 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.14, MAC=1a:dd:4d:cb:8d:42, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:12:28,931 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.94, MAC=fc:be:ba:b7:82:a1, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:12:28,937 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.94, MAC=fc:be:ba:b7:82:a1, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:17:10,233 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.245, MAC=fc:dc:98:79:8c:3a, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:17:10,238 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.245, MAC=fc:dc:98:79:8c:3a, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:17:13,264 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.72, MAC=83:c2:ea:06:e5:7a, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:17:13,269 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.72, MAC=83:c2:ea:06:e5:7a, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:17:19,305 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.43, MAC=b5:d1:78:fd:85:2a, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:17:19,308 - WARNING - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.43, MAC=b5:d1:78:fd:85:2a, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:17:30,553 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 15:17:30,553 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 15:17:37,915 - INFO - 127.0.0.1 - - [13/Jan/2026 15:17:37] "GET / HTTP/1.1" 200 -
+2026-01-13 15:17:41,286 - INFO - 127.0.0.1 - - [13/Jan/2026 15:17:41] "GET /pending HTTP/1.1" 200 -
+2026-01-13 15:17:42,294 - INFO - 127.0.0.1 - - [13/Jan/2026 15:17:42] "GET / HTTP/1.1" 200 -
+2026-01-13 15:17:43,301 - INFO - 127.0.0.1 - - [13/Jan/2026 15:17:43] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 15:17:52,112 - INFO - 127.0.0.1 - - [13/Jan/2026 15:17:52] "GET / HTTP/1.1" 200 -
+2026-01-13 15:17:53,936 - INFO - 127.0.0.1 - - [13/Jan/2026 15:17:53] "GET /stats HTTP/1.1" 200 -
+2026-01-13 15:17:57,437 - INFO - 127.0.0.1 - - [13/Jan/2026 15:17:57] "GET / HTTP/1.1" 200 -
+2026-01-13 15:17:58,447 - INFO - 127.0.0.1 - - [13/Jan/2026 15:17:58] "GET /allowed HTTP/1.1" 200 -
+2026-01-13 15:27:06,153 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.173, MAC=99:14:90:34:8d:d9, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:27:06,158 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.173, MAC=99:14:90:34:8d:d9, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:27:12,214 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.87, MAC=a4:53:60:cc:ef:8c, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:27:12,219 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.87, MAC=a4:53:60:cc:ef:8c, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:27:20,823 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 15:27:20,823 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 15:27:32,087 - INFO - 127.0.0.1 - - [13/Jan/2026 15:27:32] "GET / HTTP/1.1" 200 -
+2026-01-13 15:27:33,917 - INFO - 127.0.0.1 - - [13/Jan/2026 15:27:33] "GET /pending HTTP/1.1" 200 -
+2026-01-13 15:27:34,999 - INFO - 127.0.0.1 - - [13/Jan/2026 15:27:34] "GET / HTTP/1.1" 200 -
+2026-01-13 15:27:36,848 - INFO - 127.0.0.1 - - [13/Jan/2026 15:27:36] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 15:27:41,962 - INFO - 127.0.0.1 - - [13/Jan/2026 15:27:41] "GET /stats HTTP/1.1" 200 -
+2026-01-13 15:27:43,374 - INFO - 127.0.0.1 - - [13/Jan/2026 15:27:43] "GET / HTTP/1.1" 200 -
+2026-01-13 15:31:46,930 - INFO - 127.0.0.1 - - [13/Jan/2026 15:31:46] "GET /pending HTTP/1.1" 200 -
+2026-01-13 15:41:02,101 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.184, MAC=d7:12:d3:e1:4c:b2, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:41:02,106 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.184, MAC=d7:12:d3:e1:4c:b2, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:41:05,139 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.116, MAC=21:32:e3:f5:b8:c3, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:41:05,143 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.116, MAC=21:32:e3:f5:b8:c3, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:41:17,239 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.223, MAC=65:ca:7b:90:d1:69, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:41:17,243 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.223, MAC=65:ca:7b:90:d1:69, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:41:20,264 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.207, MAC=df:16:d0:13:4c:6a, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:41:20,269 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.207, MAC=df:16:d0:13:4c:6a, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:43:18,473 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 15:43:18,473 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 15:43:21,517 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.167, MAC=93:9a:16:28:92:00, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:43:21,521 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.167, MAC=93:9a:16:28:92:00, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:43:24,548 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.222, MAC=57:92:6b:04:3e:0a, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:43:24,552 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.222, MAC=57:92:6b:04:3e:0a, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:43:47,571 - INFO - 127.0.0.1 - - [13/Jan/2026 15:43:47] "GET /pending HTTP/1.1" 200 -
+2026-01-13 15:43:49,256 - INFO - 127.0.0.1 - - [13/Jan/2026 15:43:49] "GET / HTTP/1.1" 200 -
+2026-01-13 15:43:50,649 - INFO - 127.0.0.1 - - [13/Jan/2026 15:43:50] "GET /pending HTTP/1.1" 200 -
+2026-01-13 15:43:51,582 - INFO - 127.0.0.1 - - [13/Jan/2026 15:43:51] "GET / HTTP/1.1" 200 -
+2026-01-13 15:43:51,774 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.127, MAC=c3:1e:fc:68:bf:bf, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:43:51,782 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.127, MAC=c3:1e:fc:68:bf:bf, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:43:52,736 - INFO - 127.0.0.1 - - [13/Jan/2026 15:43:52] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 15:43:57,827 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.221, MAC=80:2c:0e:43:21:03, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:43:57,831 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.221, MAC=80:2c:0e:43:21:03, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:44:02,127 - INFO - 127.0.0.1 - - [13/Jan/2026 15:44:02] "GET /stats HTTP/1.1" 200 -
+2026-01-13 15:44:04,942 - INFO - 127.0.0.1 - - [13/Jan/2026 15:44:04] "GET / HTTP/1.1" 200 -
+2026-01-13 15:44:05,837 - INFO - 127.0.0.1 - - [13/Jan/2026 15:44:05] "GET /logs HTTP/1.1" 200 -
+2026-01-13 15:44:12,816 - INFO - 127.0.0.1 - - [13/Jan/2026 15:44:12] "GET /allowed HTTP/1.1" 200 -
+2026-01-13 15:44:12,952 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.134, MAC=1e:c0:2f:7e:cb:2e, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:44:12,956 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.134, MAC=1e:c0:2f:7e:cb:2e, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:44:15,778 - INFO - 127.0.0.1 - - [13/Jan/2026 15:44:15] "GET / HTTP/1.1" 200 -
+2026-01-13 15:44:16,513 - INFO - 127.0.0.1 - - [13/Jan/2026 15:44:16] "GET /pending HTTP/1.1" 200 -
+2026-01-13 15:44:17,495 - INFO - 127.0.0.1 - - [13/Jan/2026 15:44:17] "GET / HTTP/1.1" 200 -
+2026-01-13 15:44:19,034 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.168, MAC=60:a5:ab:5b:58:91, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:44:19,039 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.168, MAC=60:a5:ab:5b:58:91, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:44:32,147 - INFO - 127.0.0.1 - - [13/Jan/2026 15:44:32] "GET /pending HTTP/1.1" 200 -
+2026-01-13 15:44:33,554 - INFO - 127.0.0.1 - - [13/Jan/2026 15:44:33] "GET / HTTP/1.1" 200 -
+2026-01-13 15:44:39,298 - INFO - 127.0.0.1 - - [13/Jan/2026 15:44:39] "GET /logs HTTP/1.1" 200 -
+2026-01-13 15:44:41,259 - INFO - 127.0.0.1 - - [13/Jan/2026 15:44:41] "GET /stats HTTP/1.1" 200 -
+2026-01-13 15:44:43,472 - INFO - 127.0.0.1 - - [13/Jan/2026 15:44:43] "GET / HTTP/1.1" 200 -
+2026-01-13 15:44:46,297 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.138, MAC=71:d6:89:da:7d:2e, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:44:46,301 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.138, MAC=71:d6:89:da:7d:2e, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:44:52,362 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.244, MAC=58:5c:99:f7:35:ea, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:44:52,366 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.244, MAC=58:5c:99:f7:35:ea, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:44:55,388 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.111, MAC=8f:14:5d:53:97:c5, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:44:55,393 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.111, MAC=8f:14:5d:53:97:c5, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:46:53,958 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 15:46:53,958 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 15:46:59,835 - INFO - 127.0.0.1 - - [13/Jan/2026 15:46:59] "GET /allowed HTTP/1.1" 200 -
+2026-01-13 15:47:01,143 - INFO - 127.0.0.1 - - [13/Jan/2026 15:47:01] "GET / HTTP/1.1" 200 -
+2026-01-13 15:47:02,865 - INFO - 127.0.0.1 - - [13/Jan/2026 15:47:02] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 15:47:06,091 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.226, MAC=a5:2b:72:66:f7:29, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:47:06,096 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.226, MAC=a5:2b:72:66:f7:29, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:47:11,607 - INFO - 127.0.0.1 - - [13/Jan/2026 15:47:11] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 15:47:12,163 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.140, MAC=78:f3:95:25:b9:1b, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:47:12,170 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.140, MAC=78:f3:95:25:b9:1b, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:47:21,245 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.180, MAC=b6:0e:f5:40:8e:90, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:47:21,250 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.180, MAC=b6:0e:f5:40:8e:90, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:47:33,345 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.184, MAC=e8:8b:bd:fc:c3:d0, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:47:33,350 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.184, MAC=e8:8b:bd:fc:c3:d0, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:47:45,448 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.131, MAC=2c:9e:3f:dc:49:ae, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:47:45,453 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.131, MAC=2c:9e:3f:dc:49:ae, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:47:54,548 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.201, MAC=df:40:5b:eb:86:d0, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:47:54,551 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.201, MAC=df:40:5b:eb:86:d0, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:48:50,673 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 15:48:50,673 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 15:48:54,919 - INFO - 127.0.0.1 - - [13/Jan/2026 15:48:54] "GET / HTTP/1.1" 200 -
+2026-01-13 15:48:55,649 - INFO - 127.0.0.1 - - [13/Jan/2026 15:48:55] "GET / HTTP/1.1" 200 -
+2026-01-13 15:48:56,509 - INFO - 127.0.0.1 - - [13/Jan/2026 15:48:56] "GET /logs HTTP/1.1" 200 -
+2026-01-13 15:48:56,742 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.175, MAC=3c:7b:01:db:28:10, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:48:56,751 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.175, MAC=3c:7b:01:db:28:10, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:48:58,957 - INFO - 127.0.0.1 - - [13/Jan/2026 15:48:58] "GET /pending HTTP/1.1" 200 -
+2026-01-13 15:49:02,793 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.239, MAC=be:ce:27:3e:34:12, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:49:02,799 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.239, MAC=be:ce:27:3e:34:12, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:49:27,368 - INFO - 127.0.0.1 - - [13/Jan/2026 15:49:27] "GET /allowed HTTP/1.1" 200 -
+2026-01-13 15:49:29,640 - INFO - 127.0.0.1 - - [13/Jan/2026 15:49:29] "GET /pending HTTP/1.1" 200 -
+2026-01-13 15:49:30,022 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.249, MAC=3f:f4:74:3c:e7:03, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:49:30,030 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.249, MAC=3f:f4:74:3c:e7:03, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:49:32,155 - INFO - 127.0.0.1 - - [13/Jan/2026 15:49:32] "GET /allow/8189313c HTTP/1.1" 200 -
+2026-01-13 15:49:37,017 - INFO - 127.0.0.1 - - [13/Jan/2026 15:49:37] "GET /pending HTTP/1.1" 200 -
+2026-01-13 15:49:39,107 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.133, MAC=c3:5a:e0:a8:c6:5e, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:49:39,114 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.133, MAC=c3:5a:e0:a8:c6:5e, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:49:40,383 - INFO - 127.0.0.1 - - [13/Jan/2026 15:49:40] "GET /allow/2852ffd7 HTTP/1.1" 200 -
+2026-01-13 15:49:41,432 - INFO - 127.0.0.1 - - [13/Jan/2026 15:49:41] "GET /pending HTTP/1.1" 200 -
+2026-01-13 15:49:43,724 - INFO - 127.0.0.1 - - [13/Jan/2026 15:49:43] "GET /pending HTTP/1.1" 200 -
+2026-01-13 15:49:48,213 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.138, MAC=59:d5:75:48:4e:e5, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:49:48,221 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.138, MAC=59:d5:75:48:4e:e5, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:49:48,372 - INFO - 127.0.0.1 - - [13/Jan/2026 15:49:48] "GET / HTTP/1.1" 200 -
+2026-01-13 15:49:50,980 - INFO - 127.0.0.1 - - [13/Jan/2026 15:49:50] "GET /pending HTTP/1.1" 200 -
+2026-01-13 15:49:55,675 - INFO - 127.0.0.1 - - [13/Jan/2026 15:49:55] "GET / HTTP/1.1" 200 -
+2026-01-13 15:49:57,436 - INFO - 127.0.0.1 - - [13/Jan/2026 15:49:57] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 15:50:01,146 - INFO - 127.0.0.1 - - [13/Jan/2026 15:50:01] "GET / HTTP/1.1" 200 -
+2026-01-13 15:50:12,446 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.148, MAC=cb:a5:bd:f9:49:7b, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:50:12,453 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.148, MAC=cb:a5:bd:f9:49:7b, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:50:24,539 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.232, MAC=2d:e6:5f:44:52:dc, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:50:24,547 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.232, MAC=2d:e6:5f:44:52:dc, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:50:30,587 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.144, MAC=01:3a:24:b7:66:02, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:50:30,596 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.144, MAC=01:3a:24:b7:66:02, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:50:33,618 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.208, MAC=4a:8b:75:fc:1a:76, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:50:33,625 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.208, MAC=4a:8b:75:fc:1a:76, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:50:39,682 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.216, MAC=4c:74:f5:9e:64:f0, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:50:39,689 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.216, MAC=4c:74:f5:9e:64:f0, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:51:13,022 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.193, MAC=ff:db:43:a5:82:d4, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:51:13,032 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.193, MAC=ff:db:43:a5:82:d4, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:51:25,119 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.123, MAC=20:0c:47:e1:a6:c1, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:51:25,126 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.123, MAC=20:0c:47:e1:a6:c1, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:51:28,142 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.107, MAC=c5:60:d7:5f:be:e6, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:51:28,152 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.107, MAC=c5:60:d7:5f:be:e6, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:51:52,371 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.175, MAC=18:4b:3c:15:97:87, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:51:52,378 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.175, MAC=18:4b:3c:15:97:87, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:51:55,394 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.128, MAC=4d:c5:14:c7:71:cf, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:51:55,403 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.128, MAC=4d:c5:14:c7:71:cf, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:52:10,521 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.224, MAC=ad:68:79:25:88:df, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:52:10,529 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.224, MAC=ad:68:79:25:88:df, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:52:25,657 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.206, MAC=4f:19:91:62:d2:aa, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:52:25,665 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.206, MAC=4f:19:91:62:d2:aa, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:52:28,690 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.235, MAC=12:ab:6f:d6:77:84, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:52:28,698 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.235, MAC=12:ab:6f:d6:77:84, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:52:37,790 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.143, MAC=2b:6e:a7:f8:ab:0d, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:52:37,798 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.143, MAC=2b:6e:a7:f8:ab:0d, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:52:40,821 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.110, MAC=3f:3a:bb:83:ea:e3, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:52:40,829 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.110, MAC=3f:3a:bb:83:ea:e3, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:52:58,976 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.162, MAC=82:69:43:74:dc:93, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:52:58,985 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.162, MAC=82:69:43:74:dc:93, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:53:14,106 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.227, MAC=3b:fb:d6:ca:90:16, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:53:14,113 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.227, MAC=3b:fb:d6:ca:90:16, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:53:47,390 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.118, MAC=34:53:fe:df:76:b6, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:53:47,397 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.118, MAC=34:53:fe:df:76:b6, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:53:50,410 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.246, MAC=c5:39:42:f6:e3:c1, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:53:50,416 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.246, MAC=c5:39:42:f6:e3:c1, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:53:56,472 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.102, MAC=ae:ff:a0:9f:6f:59, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:53:56,483 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.102, MAC=ae:ff:a0:9f:6f:59, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:54:20,693 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.151, MAC=b8:c8:5f:a7:18:95, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:54:20,700 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.151, MAC=b8:c8:5f:a7:18:95, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:54:23,725 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.210, MAC=0d:b9:4d:89:12:5a, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:54:23,734 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.210, MAC=0d:b9:4d:89:12:5a, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:54:44,923 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.181, MAC=9f:d7:c4:08:3d:05, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:54:44,931 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.181, MAC=9f:d7:c4:08:3d:05, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:54:47,939 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.121, MAC=90:6b:8a:e1:8f:66, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:54:47,946 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.121, MAC=90:6b:8a:e1:8f:66, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:55:00,036 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.237, MAC=c1:b9:ec:ae:e9:b3, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:55:00,044 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.237, MAC=c1:b9:ec:ae:e9:b3, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:55:09,123 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.226, MAC=a7:ae:1b:aa:69:31, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:55:09,134 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.226, MAC=a7:ae:1b:aa:69:31, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:55:15,187 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.202, MAC=96:1d:66:ed:e0:30, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:55:15,194 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.202, MAC=96:1d:66:ed:e0:30, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:55:30,312 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.188, MAC=25:15:81:06:fc:63, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:55:30,320 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.188, MAC=25:15:81:06:fc:63, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:55:45,432 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=a7:ad:db:42:84:e9, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:55:45,439 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=a7:ad:db:42:84:e9, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:55:57,552 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.144, MAC=3d:a7:0b:5a:5f:e4, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:55:57,559 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.144, MAC=3d:a7:0b:5a:5f:e4, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:56:18,769 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.244, MAC=80:60:4d:4a:09:4c, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:56:18,777 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.244, MAC=80:60:4d:4a:09:4c, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:56:24,821 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.215, MAC=ab:fb:c0:ac:c4:21, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:56:24,831 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.215, MAC=ab:fb:c0:ac:c4:21, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:56:30,864 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.144, MAC=2b:68:96:85:76:67, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:56:30,871 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.144, MAC=2b:68:96:85:76:67, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:56:33,883 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.178, MAC=b3:6e:e7:13:f2:dc, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:56:33,891 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.178, MAC=b3:6e:e7:13:f2:dc, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:56:39,949 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.145, MAC=da:f1:2e:af:ca:6e, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:56:39,957 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.145, MAC=da:f1:2e:af:ca:6e, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:57:01,147 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.238, MAC=c1:5e:63:c0:c1:6d, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:57:01,154 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.238, MAC=c1:5e:63:c0:c1:6d, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:57:10,243 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.143, MAC=04:25:59:87:84:c1, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:57:10,250 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.143, MAC=04:25:59:87:84:c1, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:57:13,269 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.250, MAC=5e:c7:55:c8:52:2c, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:57:13,278 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.250, MAC=5e:c7:55:c8:52:2c, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:57:25,372 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.115, MAC=be:ab:2c:56:c4:88, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:57:25,381 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.115, MAC=be:ab:2c:56:c4:88, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:57:31,425 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.240, MAC=02:ab:a7:a0:18:be, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:57:31,433 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.240, MAC=02:ab:a7:a0:18:be, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:57:34,444 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.236, MAC=db:aa:78:ae:0c:5b, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:57:34,451 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.236, MAC=db:aa:78:ae:0c:5b, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:57:52,597 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.203, MAC=8a:fc:70:be:34:51, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:57:52,606 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.203, MAC=8a:fc:70:be:34:51, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:04,700 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.215, MAC=c7:18:0c:65:15:b0, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:04,707 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.215, MAC=c7:18:0c:65:15:b0, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:10,758 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.174, MAC=52:4e:58:bf:29:ae, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:10,765 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.174, MAC=52:4e:58:bf:29:ae, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:13,779 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.124, MAC=8c:10:2b:23:df:ac, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:13,787 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.124, MAC=8c:10:2b:23:df:ac, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:19,849 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.130, MAC=87:dc:67:50:33:a6, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:19,856 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.130, MAC=87:dc:67:50:33:a6, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:25,901 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.181, MAC=e5:15:1a:d8:13:62, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:25,909 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.181, MAC=e5:15:1a:d8:13:62, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:35,005 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.159, MAC=78:26:cc:3d:c9:e8, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:35,012 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.159, MAC=78:26:cc:3d:c9:e8, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:38,045 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.177, MAC=a1:fe:4d:34:d2:90, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:38,054 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.177, MAC=a1:fe:4d:34:d2:90, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:44,103 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.165, MAC=18:53:bb:f3:6b:04, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:44,111 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.165, MAC=18:53:bb:f3:6b:04, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:56,200 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.135, MAC=a5:ad:66:64:c5:c9, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:58:56,207 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.135, MAC=a5:ad:66:64:c5:c9, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:59:08,292 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.208, MAC=34:6b:9e:4e:43:ff, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:59:08,300 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.208, MAC=34:6b:9e:4e:43:ff, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:59:14,352 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.181, MAC=ba:40:fb:45:2e:81, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:59:14,360 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.181, MAC=ba:40:fb:45:2e:81, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:59:17,373 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.135, MAC=9e:d7:f7:f9:89:8c, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:59:17,381 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.135, MAC=9e:d7:f7:f9:89:8c, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:59:53,671 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.234, MAC=2b:27:03:01:55:a9, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:59:53,678 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.234, MAC=2b:27:03:01:55:a9, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:59:59,720 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.155, MAC=61:da:9b:e3:9a:1c, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 15:59:59,728 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.155, MAC=61:da:9b:e3:9a:1c, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:00:11,844 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.182, MAC=c6:91:ce:8e:25:af, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:00:11,857 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.182, MAC=c6:91:ce:8e:25:af, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:00:14,873 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.162, MAC=98:6b:60:37:fe:c1, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:00:14,880 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.162, MAC=98:6b:60:37:fe:c1, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:00:23,963 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.106, MAC=11:d5:8d:34:39:f0, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:00:23,970 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.106, MAC=11:d5:8d:34:39:f0, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:00:42,120 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.114, MAC=76:f8:96:ba:fb:a1, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:00:42,128 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.114, MAC=76:f8:96:ba:fb:a1, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:00:48,172 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.144, MAC=49:66:10:19:fe:89, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:00:48,182 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.144, MAC=49:66:10:19:fe:89, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:00:57,228 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.136, MAC=d1:61:71:11:52:0c, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:00:57,236 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.136, MAC=d1:61:71:11:52:0c, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:01:06,324 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.201, MAC=d2:10:80:f3:e2:52, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:01:06,334 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.201, MAC=d2:10:80:f3:e2:52, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:01:12,374 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.216, MAC=55:dc:83:1b:4d:e0, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:01:12,381 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.216, MAC=55:dc:83:1b:4d:e0, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:01:15,394 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.142, MAC=f5:cd:84:ae:ff:d1, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:01:15,402 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.142, MAC=f5:cd:84:ae:ff:d1, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:01:18,416 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.105, MAC=b7:a3:ae:df:98:36, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:01:18,424 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.105, MAC=b7:a3:ae:df:98:36, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:01:21,439 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.115, MAC=5d:06:83:52:3b:1c, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:01:21,448 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.115, MAC=5d:06:83:52:3b:1c, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:01:27,489 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.185, MAC=69:19:87:61:d4:a0, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:01:27,497 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.185, MAC=69:19:87:61:d4:a0, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:01:39,606 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.223, MAC=49:62:b9:0d:4d:80, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:01:39,614 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.223, MAC=49:62:b9:0d:4d:80, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:02:00,771 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.241, MAC=2b:bd:ac:8c:21:46, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:02:00,779 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.241, MAC=2b:bd:ac:8c:21:46, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:02:40,090 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.150, MAC=f6:f6:05:14:7b:48, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:02:40,097 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.150, MAC=f6:f6:05:14:7b:48, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:03:10,364 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.242, MAC=7e:c3:87:b2:9a:05, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:03:10,372 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.242, MAC=7e:c3:87:b2:9a:05, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:03:22,482 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.143, MAC=75:91:34:9e:2c:cc, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:03:22,490 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.143, MAC=75:91:34:9e:2c:cc, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:03:40,651 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.226, MAC=eb:1f:60:dd:cb:84, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:03:40,659 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.226, MAC=eb:1f:60:dd:cb:84, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:03:43,676 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.188, MAC=c0:17:32:77:3f:35, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:03:43,683 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.188, MAC=c0:17:32:77:3f:35, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:03:58,798 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=71:66:ee:9a:ff:8b, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:03:58,806 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=71:66:ee:9a:ff:8b, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:04:01,835 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.209, MAC=93:dd:09:86:66:05, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:04:01,845 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.209, MAC=93:dd:09:86:66:05, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:04:19,994 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.207, MAC=13:96:7a:f5:4d:da, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:04:20,002 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.207, MAC=13:96:7a:f5:4d:da, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:04:23,007 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.151, MAC=f6:46:42:9c:82:7d, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:04:23,013 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.151, MAC=f6:46:42:9c:82:7d, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:04:29,049 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.247, MAC=19:0f:51:08:c0:24, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:04:29,057 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.247, MAC=19:0f:51:08:c0:24, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:04:35,100 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.220, MAC=6b:39:ef:26:4d:d7, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:04:35,108 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.220, MAC=6b:39:ef:26:4d:d7, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:04:56,273 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.136, MAC=42:91:8c:56:6b:0f, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:04:56,281 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.136, MAC=42:91:8c:56:6b:0f, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:05:11,414 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.137, MAC=ca:18:95:60:66:ce, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:05:11,421 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.137, MAC=ca:18:95:60:66:ce, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:05:26,552 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.149, MAC=da:d2:d4:9e:20:5c, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:05:26,559 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.149, MAC=da:d2:d4:9e:20:5c, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:05:32,586 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.107, MAC=46:55:b0:0d:fd:c2, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:05:32,593 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.107, MAC=46:55:b0:0d:fd:c2, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:05:47,736 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.187, MAC=cc:32:7f:5e:6d:d0, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:05:47,744 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.187, MAC=cc:32:7f:5e:6d:d0, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:05:50,752 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.125, MAC=19:bc:bc:fe:b3:24, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:05:50,759 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.125, MAC=19:bc:bc:fe:b3:24, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:05:59,822 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.138, MAC=97:81:5c:c0:41:2b, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:05:59,830 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.138, MAC=97:81:5c:c0:41:2b, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:06:05,864 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.238, MAC=b1:9e:a0:16:59:b9, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:06:05,872 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.238, MAC=b1:9e:a0:16:59:b9, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:06:17,967 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.185, MAC=4d:53:ef:99:80:16, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:06:17,975 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.185, MAC=4d:53:ef:99:80:16, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:06:30,072 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.129, MAC=9b:97:a4:a2:23:91, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:06:30,079 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.129, MAC=9b:97:a4:a2:23:91, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:06:33,088 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.121, MAC=0f:c7:a9:26:30:0e, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:06:33,095 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.121, MAC=0f:c7:a9:26:30:0e, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:06:39,145 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.105, MAC=7c:cb:20:f0:5c:3a, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:06:39,153 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.105, MAC=7c:cb:20:f0:5c:3a, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:06:48,230 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.114, MAC=7d:b7:5c:12:dd:66, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:06:48,239 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.114, MAC=7d:b7:5c:12:dd:66, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:07:09,414 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.149, MAC=14:32:a5:6c:cd:dc, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:07:09,421 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.149, MAC=14:32:a5:6c:cd:dc, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:07:12,444 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.216, MAC=53:3d:e9:23:14:a2, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:07:12,450 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.216, MAC=53:3d:e9:23:14:a2, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:07:18,498 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.226, MAC=3d:36:f2:24:52:aa, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:07:18,506 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.226, MAC=3d:36:f2:24:52:aa, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:07:30,613 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.158, MAC=e9:29:5c:2a:b4:77, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:07:30,621 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.158, MAC=e9:29:5c:2a:b4:77, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:07:45,765 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.235, MAC=c5:7f:a2:5d:36:c8, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:07:45,773 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.235, MAC=c5:7f:a2:5d:36:c8, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:07:48,794 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.207, MAC=6c:de:ca:11:3b:93, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:07:48,801 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.207, MAC=6c:de:ca:11:3b:93, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:08:22,091 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.137, MAC=4f:fb:d3:1b:94:44, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:08:22,099 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.137, MAC=4f:fb:d3:1b:94:44, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:08:34,193 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.115, MAC=2b:65:f0:b9:64:24, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:08:34,201 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.115, MAC=2b:65:f0:b9:64:24, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:08:49,314 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.176, MAC=78:3d:f2:bf:bb:0c, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:08:49,322 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.176, MAC=78:3d:f2:bf:bb:0c, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:08:55,379 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.163, MAC=09:fb:0b:e1:d6:db, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:08:55,387 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.163, MAC=09:fb:0b:e1:d6:db, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:09:01,429 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.167, MAC=42:2d:df:ae:5d:0f, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:09:01,436 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.167, MAC=42:2d:df:ae:5d:0f, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:09:07,497 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.191, MAC=3e:df:63:5c:85:cf, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:09:07,505 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.191, MAC=3e:df:63:5c:85:cf, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:09:25,645 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.163, MAC=4b:15:3f:4a:89:f5, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:09:25,653 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.163, MAC=4b:15:3f:4a:89:f5, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:09:43,786 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.243, MAC=84:12:27:4d:7c:ed, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:09:43,794 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.243, MAC=84:12:27:4d:7c:ed, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:09:52,876 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.224, MAC=5a:20:7c:4e:1c:c8, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:09:52,884 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.224, MAC=5a:20:7c:4e:1c:c8, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:10:01,959 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.183, MAC=de:77:4b:9c:cf:a1, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:10:01,967 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.183, MAC=de:77:4b:9c:cf:a1, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:10:11,042 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.114, MAC=8d:86:56:a9:10:80, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:10:11,046 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.114, MAC=8d:86:56:a9:10:80, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:10:20,105 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.129, MAC=d9:e8:48:0a:d8:fb, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:10:20,112 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.129, MAC=d9:e8:48:0a:d8:fb, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:10:35,233 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.203, MAC=b8:94:a9:0b:1b:3e, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:10:35,240 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.203, MAC=b8:94:a9:0b:1b:3e, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:10:53,409 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.186, MAC=c3:74:f3:95:83:28, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:10:53,416 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.186, MAC=c3:74:f3:95:83:28, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:10:56,436 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.186, MAC=bc:bc:25:45:d3:fb, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:10:56,444 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.186, MAC=bc:bc:25:45:d3:fb, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:11:05,510 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.201, MAC=85:22:b5:32:5f:59, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:11:05,519 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.201, MAC=85:22:b5:32:5f:59, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:11:47,886 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.192, MAC=69:56:a6:4f:1a:66, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:11:47,893 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.192, MAC=69:56:a6:4f:1a:66, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:11:59,996 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.230, MAC=7d:9b:16:5c:b9:f4, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:12:00,004 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.230, MAC=7d:9b:16:5c:b9:f4, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:12:12,102 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.151, MAC=28:12:02:97:cc:14, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:12:12,111 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.151, MAC=28:12:02:97:cc:14, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:12:27,239 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.181, MAC=55:62:56:90:ac:c6, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:12:27,247 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.181, MAC=55:62:56:90:ac:c6, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:12:42,394 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.215, MAC=c7:63:df:46:2a:a9, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:12:42,401 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.215, MAC=c7:63:df:46:2a:a9, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:12:51,485 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.158, MAC=9e:b8:04:2c:f1:a6, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:12:51,492 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.158, MAC=9e:b8:04:2c:f1:a6, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:12:54,521 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.150, MAC=a2:88:48:be:09:2e, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:12:54,529 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.150, MAC=a2:88:48:be:09:2e, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:12:57,555 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.104, MAC=71:4c:0f:53:b2:87, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:12:57,562 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.104, MAC=71:4c:0f:53:b2:87, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:13:24,808 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.166, MAC=ac:74:0d:8b:73:35, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:13:24,814 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.166, MAC=ac:74:0d:8b:73:35, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:13:39,922 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.198, MAC=27:de:40:8f:3b:0e, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:13:39,931 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.198, MAC=27:de:40:8f:3b:0e, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:14:01,123 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.183, MAC=41:c8:b3:ad:ff:21, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:14:01,130 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.183, MAC=41:c8:b3:ad:ff:21, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:14:13,231 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.195, MAC=a2:97:80:cf:f4:1e, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:14:13,239 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.195, MAC=a2:97:80:cf:f4:1e, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:14:19,282 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.182, MAC=9e:99:76:c1:ee:18, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:14:19,293 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.182, MAC=9e:99:76:c1:ee:18, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:15:25,876 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.114, MAC=a4:e9:ce:17:a7:83, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:15:25,884 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.114, MAC=a4:e9:ce:17:a7:83, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:15:37,987 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.219, MAC=db:49:e4:8c:e2:74, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:15:37,994 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.219, MAC=db:49:e4:8c:e2:74, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:15:47,059 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.135, MAC=bb:0d:ca:6b:6a:91, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:15:47,066 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.135, MAC=bb:0d:ca:6b:6a:91, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:20,353 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.247, MAC=0f:98:ae:58:19:8f, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:20,361 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.247, MAC=0f:98:ae:58:19:8f, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:26,396 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.242, MAC=7e:bd:4a:80:9b:f6, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:26,405 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.242, MAC=7e:bd:4a:80:9b:f6, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:29,430 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.169, MAC=62:59:98:18:23:15, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:29,437 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.169, MAC=62:59:98:18:23:15, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:35,485 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.135, MAC=5f:5b:db:90:40:99, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:35,493 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.135, MAC=5f:5b:db:90:40:99, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:41,534 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.217, MAC=24:c3:53:3c:8a:c0, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:41,542 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.217, MAC=24:c3:53:3c:8a:c0, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:44,550 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.221, MAC=17:10:aa:e1:10:dc, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:44,559 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.221, MAC=17:10:aa:e1:10:dc, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:47,585 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.147, MAC=f8:80:91:10:23:11, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:47,593 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.147, MAC=f8:80:91:10:23:11, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:50,604 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.142, MAC=52:ae:26:92:87:f2, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:50,613 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.142, MAC=52:ae:26:92:87:f2, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:59,658 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.203, MAC=8e:32:4a:fe:f1:d9, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:16:59,665 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.203, MAC=8e:32:4a:fe:f1:d9, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:17:08,765 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.136, MAC=97:b1:df:a0:fc:b2, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:17:08,773 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.136, MAC=97:b1:df:a0:fc:b2, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:17:11,779 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.165, MAC=63:2c:27:c7:c7:bc, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:17:11,786 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.165, MAC=63:2c:27:c7:c7:bc, порт=515 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:17:20,843 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.219, MAC=7e:e3:52:89:51:fc, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:17:20,850 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.219, MAC=7e:e3:52:89:51:fc, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:17:42,025 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.153, MAC=32:2c:7e:bf:89:81, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:17:42,034 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.153, MAC=32:2c:7e:bf:89:81, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:17:48,084 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.194, MAC=98:60:c8:4a:98:7b, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:17:48,090 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.194, MAC=98:60:c8:4a:98:7b, порт=631 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:17:51,115 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.140, MAC=31:98:59:9c:5e:b2, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:17:51,123 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.140, MAC=31:98:59:9c:5e:b2, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:18:00,199 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.220, MAC=37:c5:21:dc:bf:82, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:18:00,208 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.220, MAC=37:c5:21:dc:bf:82, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:18:21,385 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.123, MAC=da:34:14:cf:54:d4, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:18:21,390 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.123, MAC=da:34:14:cf:54:d4, порт=9100 (АВТОМАТИЧЕСКИ ЗАБЛОКИРОВАНО)
+2026-01-13 16:20:55,526 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 16:20:55,526 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 16:20:59,532 - INFO - 127.0.0.1 - - [13/Jan/2026 16:20:59] "GET /pending HTTP/1.1" 200 -
+2026-01-13 16:21:01,594 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.187, MAC=44:db:9f:12:78:11, порт=9100
+2026-01-13 16:21:02,643 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:02] "GET /allow/ac15d05d HTTP/1.1" 200 -
+2026-01-13 16:21:03,738 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:03] "GET /pending HTTP/1.1" 200 -
+2026-01-13 16:21:04,624 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.159, MAC=27:74:c5:4f:63:f2, порт=631
+2026-01-13 16:21:10,671 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.149, MAC=ba:99:9b:24:12:bc, порт=9100
+2026-01-13 16:21:12,394 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:12] "GET / HTTP/1.1" 200 -
+2026-01-13 16:21:13,237 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:13] "GET / HTTP/1.1" 200 -
+2026-01-13 16:21:13,705 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.207, MAC=33:56:0e:f6:9d:d5, порт=515
+2026-01-13 16:21:14,759 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:14] "GET / HTTP/1.1" 200 -
+2026-01-13 16:21:14,914 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:14] "GET / HTTP/1.1" 200 -
+2026-01-13 16:21:15,092 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:15] "GET / HTTP/1.1" 200 -
+2026-01-13 16:21:15,247 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:15] "GET / HTTP/1.1" 200 -
+2026-01-13 16:21:15,415 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:15] "GET / HTTP/1.1" 200 -
+2026-01-13 16:21:15,568 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:15] "GET / HTTP/1.1" 200 -
+2026-01-13 16:21:15,715 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:15] "GET / HTTP/1.1" 200 -
+2026-01-13 16:21:15,883 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:15] "GET / HTTP/1.1" 200 -
+2026-01-13 16:21:16,004 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:16] "GET / HTTP/1.1" 200 -
+2026-01-13 16:21:31,742 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 16:21:31,743 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 16:21:34,792 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.200, MAC=8b:78:8d:82:71:31, порт=515
+2026-01-13 16:21:37,003 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:37] "GET / HTTP/1.1" 200 -
+2026-01-13 16:21:38,367 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:38] "GET /pending HTTP/1.1" 200 -
+2026-01-13 16:21:43,882 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.188, MAC=83:b5:18:99:02:98, порт=631
+2026-01-13 16:21:44,488 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:44] "GET /allow/a1541c17 HTTP/1.1" 200 -
+2026-01-13 16:21:46,955 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:46] "GET /pending HTTP/1.1" 200 -
+2026-01-13 16:21:49,397 - INFO - 127.0.0.1 - - [13/Jan/2026 16:21:49] "[33mGET /block/cfe7f046 HTTP/1.1[0m" 404 -
+2026-01-13 16:21:49,936 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.187, MAC=ea:18:e8:5a:48:a6, порт=631
+2026-01-13 16:21:52,961 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.197, MAC=a9:21:56:3b:d7:e2, порт=631
+2026-01-13 16:22:02,043 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.229, MAC=f3:27:65:2f:36:3c, порт=9100
+2026-01-13 16:22:05,064 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.194, MAC=2c:92:2c:02:48:00, порт=9100
+2026-01-13 16:22:10,397 - INFO - 127.0.0.1 - - [13/Jan/2026 16:22:10] "[33mGET /block/e3a56197 HTTP/1.1[0m" 404 -
+2026-01-13 16:22:14,149 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.121, MAC=38:a4:78:32:1b:1c, порт=515
+2026-01-13 16:22:17,180 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.231, MAC=1c:5b:ba:75:79:2c, порт=631
+2026-01-13 16:22:29,299 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.149, MAC=68:29:93:6c:b1:98, порт=631
+2026-01-13 16:22:32,334 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.155, MAC=30:4e:6f:c1:fe:4d, порт=9100
+2026-01-13 16:22:41,412 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.128, MAC=c8:b5:38:d9:44:40, порт=515
+2026-01-13 16:22:43,706 - INFO - 127.0.0.1 - - [13/Jan/2026 16:22:43] "GET / HTTP/1.1" 200 -
+2026-01-13 16:22:45,449 - INFO - 127.0.0.1 - - [13/Jan/2026 16:22:45] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 16:22:48,210 - INFO - 127.0.0.1 - - [13/Jan/2026 16:22:48] "POST /api/unblock_ip HTTP/1.1" 200 -
+2026-01-13 16:22:50,965 - INFO - 127.0.0.1 - - [13/Jan/2026 16:22:50] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 16:22:54,484 - INFO - 127.0.0.1 - - [13/Jan/2026 16:22:54] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 16:22:57,222 - INFO - 127.0.0.1 - - [13/Jan/2026 16:22:57] "GET /allowed HTTP/1.1" 200 -
+2026-01-13 16:22:59,582 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.123, MAC=5f:3a:65:23:a4:a2, порт=515
+2026-01-13 16:23:01,201 - INFO - 127.0.0.1 - - [13/Jan/2026 16:23:01] "GET / HTTP/1.1" 200 -
+2026-01-13 16:23:02,560 - INFO - 127.0.0.1 - - [13/Jan/2026 16:23:02] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 16:23:04,505 - INFO - 127.0.0.1 - - [13/Jan/2026 16:23:04] "POST /api/unblock_ip HTTP/1.1" 200 -
+2026-01-13 16:23:06,525 - INFO - 127.0.0.1 - - [13/Jan/2026 16:23:06] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 16:23:09,619 - INFO - 127.0.0.1 - - [13/Jan/2026 16:23:09] "GET /allowed HTTP/1.1" 200 -
+2026-01-13 16:23:11,024 - INFO - 127.0.0.1 - - [13/Jan/2026 16:23:11] "GET / HTTP/1.1" 200 -
+2026-01-13 16:23:12,058 - INFO - 127.0.0.1 - - [13/Jan/2026 16:23:12] "GET /pending HTTP/1.1" 200 -
+2026-01-13 16:23:13,929 - INFO - 127.0.0.1 - - [13/Jan/2026 16:23:13] "GET /allow/cfe7f046 HTTP/1.1" 200 -
+2026-01-13 16:23:17,744 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.195, MAC=c9:90:8a:65:41:56, порт=515
+2026-01-13 16:23:38,938 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.236, MAC=72:11:a5:14:c4:05, порт=9100
+2026-01-13 16:24:03,149 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.223, MAC=59:0a:58:0f:87:73, порт=515
+2026-01-13 16:24:12,208 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.180, MAC=c7:81:f9:22:a3:38, порт=9100
+2026-01-13 16:24:15,227 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.159, MAC=56:7e:ae:f8:49:ef, порт=631
+2026-01-13 16:24:39,448 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.136, MAC=f3:a9:ea:09:80:4c, порт=515
+2026-01-13 16:24:48,523 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.168, MAC=6e:64:b7:e9:26:31, порт=515
+2026-01-13 16:25:00,637 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.217, MAC=99:48:d4:81:db:a5, порт=515
+2026-01-13 16:25:03,680 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.218, MAC=1b:3f:04:83:db:ed, порт=9100
+2026-01-13 16:25:06,712 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.221, MAC=25:4e:3e:18:e6:c8, порт=515
+2026-01-13 16:25:09,739 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.116, MAC=14:1e:d1:7a:6b:bd, порт=9100
+2026-01-13 16:25:18,828 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.244, MAC=b8:00:8d:e7:1d:93, порт=9100
+2026-01-13 16:25:24,874 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.160, MAC=e3:fe:6f:81:db:42, порт=9100
+2026-01-13 16:25:33,951 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.182, MAC=56:5b:59:bf:21:d3, порт=515
+2026-01-13 16:25:43,027 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.115, MAC=7a:c3:96:40:3d:34, порт=515
+2026-01-13 16:25:46,059 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.250, MAC=df:84:41:ce:1b:9c, порт=515
+2026-01-13 16:25:52,109 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.143, MAC=40:ef:50:5e:be:72, порт=515
+2026-01-13 16:25:58,150 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.140, MAC=eb:2c:2e:cc:ac:82, порт=515
+2026-01-13 16:26:02,105 - INFO - 127.0.0.1 - - [13/Jan/2026 16:26:02] "GET /pending HTTP/1.1" 200 -
+2026-01-13 16:26:37,531 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.228, MAC=09:df:ea:6a:f1:b8, порт=9100
+2026-01-13 16:26:40,553 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.137, MAC=dd:d3:dc:44:fb:15, порт=9100
+2026-01-13 16:27:01,723 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.162, MAC=07:2b:6d:19:87:b6, порт=9100
+2026-01-13 16:27:53,171 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.207, MAC=e5:cb:a4:7d:66:27, порт=515
+2026-01-13 16:47:09,339 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 16:47:09,339 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 16:47:16,253 - INFO - 127.0.0.1 - - [13/Jan/2026 16:47:16] "GET / HTTP/1.1" 200 -
+2026-01-13 16:47:17,387 - INFO - 127.0.0.1 - - [13/Jan/2026 16:47:17] "GET /pending HTTP/1.1" 200 -
+2026-01-13 16:47:18,431 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.134, MAC=d1:a3:9b:90:d1:8c, порт=515
+2026-01-13 16:47:19,691 - INFO - 127.0.0.1 - - [13/Jan/2026 16:47:19] "POST /api/allow_device HTTP/1.1" 200 -
+2026-01-13 16:47:23,874 - INFO - 127.0.0.1 - - [13/Jan/2026 16:47:23] "GET /pending HTTP/1.1" 200 -
+2026-01-13 16:47:24,484 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.147, MAC=71:a8:04:ce:0a:c3, порт=515
+2026-01-13 16:47:26,820 - INFO - 127.0.0.1 - - [13/Jan/2026 16:47:26] "GET / HTTP/1.1" 200 -
+2026-01-13 16:47:28,902 - INFO - 127.0.0.1 - - [13/Jan/2026 16:47:28] "GET /allowed HTTP/1.1" 200 -
+2026-01-13 16:47:30,538 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.213, MAC=a8:2c:0a:ed:c1:86, порт=515
+2026-01-13 16:47:42,633 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.148, MAC=2f:80:13:3a:33:ba, порт=631
+2026-01-13 16:47:45,662 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.156, MAC=77:30:bf:80:6f:08, порт=631
+2026-01-13 16:47:51,715 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.194, MAC=ed:81:85:16:06:62, порт=631
+2026-01-13 16:47:54,752 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.113, MAC=c9:09:ca:bd:e7:e6, порт=9100
+2026-01-13 16:48:00,811 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.124, MAC=96:84:f5:8c:0c:ff, порт=9100
+2026-01-13 16:48:03,829 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.129, MAC=56:2b:48:36:dc:2c, порт=9100
+2026-01-13 16:48:21,864 - INFO - 127.0.0.1 - - [13/Jan/2026 16:48:21] "GET / HTTP/1.1" 200 -
+2026-01-13 16:48:22,011 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.203, MAC=50:bf:ec:d9:dd:7f, порт=9100
+2026-01-13 16:48:23,092 - INFO - 127.0.0.1 - - [13/Jan/2026 16:48:23] "[33mGET /stats HTTP/1.1[0m" 404 -
+2026-01-13 16:48:25,604 - INFO - 127.0.0.1 - - [13/Jan/2026 16:48:25] "[33mGET /firewall HTTP/1.1[0m" 404 -
+2026-01-13 16:48:28,076 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.238, MAC=7f:01:37:57:1c:d8, порт=9100
+2026-01-13 16:48:28,190 - INFO - 127.0.0.1 - - [13/Jan/2026 16:48:28] "[33mGET /firewall HTTP/1.1[0m" 404 -
+2026-01-13 16:48:30,549 - INFO - 127.0.0.1 - - [13/Jan/2026 16:48:30] "[33mGET /logs HTTP/1.1[0m" 404 -
+2026-01-13 16:48:31,105 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.146, MAC=85:fc:7d:5f:38:64, порт=9100
+2026-01-13 16:48:32,865 - INFO - 127.0.0.1 - - [13/Jan/2026 16:48:32] "GET /allowed HTTP/1.1" 200 -
+2026-01-13 16:48:34,140 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.160, MAC=25:d1:fa:6b:a3:9a, порт=631
+2026-01-13 16:48:36,602 - INFO - 127.0.0.1 - - [13/Jan/2026 16:48:36] "GET /pending HTTP/1.1" 200 -
+2026-01-13 16:48:38,929 - INFO - 127.0.0.1 - - [13/Jan/2026 16:48:38] "POST /api/block_device HTTP/1.1" 200 -
+2026-01-13 16:48:39,771 - INFO - 127.0.0.1 - - [13/Jan/2026 16:48:39] "GET /pending HTTP/1.1" 200 -
+2026-01-13 16:48:44,649 - INFO - 127.0.0.1 - - [13/Jan/2026 16:48:44] "[33mGET /firewall HTTP/1.1[0m" 404 -
+2026-01-13 16:49:04,438 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.178, MAC=2e:2e:a5:77:06:d4, порт=631
+2026-01-13 16:49:07,466 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.182, MAC=4c:5b:14:f7:c5:1b, порт=9100
+2026-01-13 16:49:13,523 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.246, MAC=34:c1:c8:3e:3d:13, порт=9100
+2026-01-13 16:49:16,558 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.219, MAC=95:ff:ab:a8:ac:98, порт=631
+2026-01-13 16:49:22,608 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.138, MAC=e6:4c:70:07:b2:fc, порт=9100
+2026-01-13 16:49:34,712 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.167, MAC=77:23:42:e6:e4:fc, порт=631
+2026-01-13 16:49:46,833 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.130, MAC=21:89:06:8d:20:3b, порт=515
+2026-01-13 16:49:58,948 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.102, MAC=f5:29:22:2c:60:ed, порт=631
+2026-01-13 16:50:32,281 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.135, MAC=f4:f1:89:3b:4a:44, порт=515
+2026-01-13 16:50:38,340 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.224, MAC=96:83:9b:a0:58:48, порт=515
+2026-01-13 16:50:41,374 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.226, MAC=ba:c3:94:83:d6:8f, порт=515
+2026-01-13 16:50:50,479 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.128, MAC=92:91:e8:50:cf:63, порт=631
+2026-01-13 16:50:56,533 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.237, MAC=8c:fa:04:a2:83:ce, порт=9100
+2026-01-13 16:50:59,561 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.106, MAC=3a:b6:cb:2e:57:db, порт=631
+2026-01-13 16:51:14,688 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.105, MAC=5c:26:68:74:47:8e, порт=631
+2026-01-13 16:51:23,772 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.122, MAC=ed:cf:a1:57:1c:e5, порт=515
+2026-01-13 16:51:38,916 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.154, MAC=e6:13:8f:23:c0:63, порт=9100
+2026-01-13 16:51:51,035 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.151, MAC=44:32:27:04:d2:05, порт=515
+2026-01-13 16:51:57,088 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.230, MAC=47:8d:86:60:bb:09, порт=631
+2026-01-13 16:52:00,120 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.169, MAC=81:84:51:a9:e0:55, порт=9100
+2026-01-13 16:52:06,180 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.172, MAC=ca:f6:bb:e6:a0:80, порт=631
+2026-01-13 16:52:21,357 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.192, MAC=1d:03:c6:aa:48:43, порт=631
+2026-01-13 16:52:30,439 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.240, MAC=91:79:0c:ce:d3:1d, порт=631
+2026-01-13 16:52:39,516 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.170, MAC=35:a0:cc:e8:f6:e6, порт=631
+2026-01-13 16:52:42,545 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.117, MAC=e4:02:b9:a3:11:74, порт=9100
+2026-01-13 16:52:51,631 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.107, MAC=9a:d0:fc:8b:74:b7, порт=9100
+2026-01-13 16:53:09,824 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.195, MAC=8a:03:97:03:aa:b4, порт=515
+2026-01-13 16:53:43,169 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.163, MAC=b2:ee:fb:0b:01:2e, порт=515
+2026-01-13 16:53:49,230 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.204, MAC=68:92:1a:60:22:41, порт=631
+2026-01-13 16:53:52,258 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.184, MAC=48:b4:9c:02:38:6d, порт=515
+2026-01-13 16:53:55,289 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.175, MAC=ab:89:6e:30:f0:43, порт=515
+2026-01-13 16:54:01,338 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.143, MAC=da:58:e8:e8:e3:40, порт=631
+2026-01-13 16:54:07,392 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.142, MAC=cd:f2:55:61:3f:6d, порт=631
+2026-01-13 16:54:47,756 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 16:54:47,756 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 16:54:55,183 - INFO - 127.0.0.1 - - [13/Jan/2026 16:54:55] "GET / HTTP/1.1" 200 -
+2026-01-13 16:54:56,900 - INFO - 127.0.0.1 - - [13/Jan/2026 16:54:56] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 16:54:59,891 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.180, MAC=5f:2d:ce:35:4a:0d, порт=9100
+2026-01-13 16:55:03,886 - INFO - 127.0.0.1 - - [13/Jan/2026 16:55:03] "GET /stats HTTP/1.1" 200 -
+2026-01-13 16:55:05,939 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.121, MAC=18:6f:23:18:77:10, порт=515
+2026-01-13 16:55:08,170 - INFO - 127.0.0.1 - - [13/Jan/2026 16:55:08] "GET / HTTP/1.1" 200 -
+2026-01-13 16:55:09,555 - INFO - 127.0.0.1 - - [13/Jan/2026 16:55:09] "GET /logs HTTP/1.1" 200 -
+2026-01-13 16:55:15,038 - INFO - 127.0.0.1 - - [13/Jan/2026 16:55:15] "GET / HTTP/1.1" 200 -
+2026-01-13 16:55:16,171 - INFO - 127.0.0.1 - - [13/Jan/2026 16:55:16] "GET /allowed HTTP/1.1" 200 -
+2026-01-13 16:55:20,324 - INFO - 127.0.0.1 - - [13/Jan/2026 16:55:20] "GET /pending HTTP/1.1" 200 -
+2026-01-13 16:55:21,081 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.115, MAC=5c:96:b9:d5:74:26, порт=9100
+2026-01-13 16:55:23,293 - INFO - 127.0.0.1 - - [13/Jan/2026 16:55:23] "POST /api/allow_device HTTP/1.1" 200 -
+2026-01-13 16:55:24,005 - INFO - 127.0.0.1 - - [13/Jan/2026 16:55:24] "GET /pending HTTP/1.1" 200 -
+2026-01-13 16:55:26,117 - INFO - 127.0.0.1 - - [13/Jan/2026 16:55:26] "POST /api/block_device HTTP/1.1" 200 -
+2026-01-13 16:55:26,917 - INFO - 127.0.0.1 - - [13/Jan/2026 16:55:26] "GET /pending HTTP/1.1" 200 -
+2026-01-13 16:55:27,130 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.174, MAC=b7:54:50:07:a5:c5, порт=631
+2026-01-13 16:55:29,243 - INFO - 127.0.0.1 - - [13/Jan/2026 16:55:29] "GET /stats HTTP/1.1" 200 -
+2026-01-13 16:55:30,162 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.184, MAC=c0:45:6e:9a:5d:5b, порт=631
+2026-01-13 16:55:31,056 - INFO - 127.0.0.1 - - [13/Jan/2026 16:55:31] "GET / HTTP/1.1" 200 -
+2026-01-13 16:55:32,510 - INFO - 127.0.0.1 - - [13/Jan/2026 16:55:32] "GET /allowed HTTP/1.1" 200 -
+2026-01-13 16:55:39,244 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.156, MAC=7a:6e:11:cf:2c:f1, порт=631
+2026-01-13 16:55:42,263 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.131, MAC=76:84:97:ad:91:e0, порт=515
+2026-01-13 16:55:57,428 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.175, MAC=66:c1:fe:08:52:1f, порт=9100
+2026-01-13 16:56:00,449 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.231, MAC=74:d5:c7:79:29:fe, порт=515
+2026-01-13 16:56:06,519 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.102, MAC=67:9a:47:e1:77:23, порт=9100
+2026-01-13 16:56:15,597 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.201, MAC=67:45:35:c4:a6:6d, порт=9100
+2026-01-13 16:56:21,664 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.245, MAC=1c:a1:bf:9b:de:b2, порт=515
+2026-01-13 16:56:33,791 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.130, MAC=01:cc:a2:f4:ca:a1, порт=9100
+2026-01-13 16:56:36,813 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.112, MAC=c3:a6:da:43:f2:5f, порт=515
+2026-01-13 16:56:42,877 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.122, MAC=48:56:81:29:a6:41, порт=631
+2026-01-13 16:56:45,900 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.157, MAC=45:e0:13:a3:b5:2d, порт=515
+2026-01-13 16:56:49,852 - INFO - 127.0.0.1 - - [13/Jan/2026 16:56:49] "GET / HTTP/1.1" 200 -
+2026-01-13 16:56:54,572 - INFO - 127.0.0.1 - - [13/Jan/2026 16:56:54] "GET /logs HTTP/1.1" 200 -
+2026-01-13 16:57:04,068 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.127, MAC=bb:8c:ab:e7:49:3b, порт=631
+2026-01-13 16:57:15,695 - INFO - NOTIFICATION: Тестовое уведомление системы
+2026-01-13 17:12:06,687 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.111, MAC=cc:e5:c6:12:2d:ad, порт=631
+2026-01-13 17:12:12,744 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.179, MAC=2b:db:ce:61:dc:b4, порт=631
+2026-01-13 17:12:33,982 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.131, MAC=44:af:f2:b6:66:6b, порт=631
+2026-01-13 17:12:40,039 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.240, MAC=36:57:d5:cc:ae:05, порт=631
+2026-01-13 17:12:53,016 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.151, MAC=d8:01:2b:92:37:f1, порт=515
+2026-01-13 17:13:23,304 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.134, MAC=a6:f8:f6:17:f4:38, порт=515
+2026-01-13 17:13:29,360 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.167, MAC=fa:2a:8c:8d:6f:4c, порт=631
+2026-01-13 17:13:32,386 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.198, MAC=d9:da:7a:a5:f1:08, порт=631
+2026-01-13 17:13:35,422 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.157, MAC=d1:3d:0f:3e:50:2b, порт=9100
+2026-01-13 17:14:14,524 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 17:14:14,524 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 17:14:20,033 - INFO - 127.0.0.1 - - [13/Jan/2026 17:14:20] "GET / HTTP/1.1" 200 -
+2026-01-13 17:14:22,270 - INFO - 127.0.0.1 - - [13/Jan/2026 17:14:22] "GET /logs HTTP/1.1" 200 -
+2026-01-13 17:14:24,197 - INFO - 127.0.0.1 - - [13/Jan/2026 17:14:24] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 17:14:26,182 - INFO - 127.0.0.1 - - [13/Jan/2026 17:14:26] "GET /pending HTTP/1.1" 200 -
+2026-01-13 17:14:28,114 - INFO - 127.0.0.1 - - [13/Jan/2026 17:14:28] "POST /api/allow_device HTTP/1.1" 200 -
+2026-01-13 17:14:28,924 - INFO - 127.0.0.1 - - [13/Jan/2026 17:14:28] "GET /pending HTTP/1.1" 200 -
+2026-01-13 17:14:32,563 - INFO - 127.0.0.1 - - [13/Jan/2026 17:14:32] "GET /allowed HTTP/1.1" 200 -
+2026-01-13 17:14:35,748 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.214, MAC=dc:eb:d5:3e:94:f3, порт=9100
+2026-01-13 17:14:38,774 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.247, MAC=9d:d7:fe:db:98:6e, порт=515
+2026-01-13 17:19:56,243 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 17:19:56,243 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 17:19:59,285 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.153, MAC=41:87:d0:26:11:7f, порт=9100
+2026-01-13 17:20:03,464 - INFO - 127.0.0.1 - - [13/Jan/2026 17:20:03] "GET / HTTP/1.1" 200 -
+2026-01-13 17:20:05,090 - INFO - 127.0.0.1 - - [13/Jan/2026 17:20:05] "GET /allowed HTTP/1.1" 200 -
+2026-01-13 17:20:07,611 - INFO - 127.0.0.1 - - [13/Jan/2026 17:20:07] "GET / HTTP/1.1" 200 -
+2026-01-13 17:20:11,193 - INFO - 127.0.0.1 - - [13/Jan/2026 17:20:11] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 17:20:11,389 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.151, MAC=e9:f3:22:0c:d2:4e, порт=515
+2026-01-13 17:20:16,509 - INFO - 127.0.0.1 - - [13/Jan/2026 17:20:16] "POST /api/remove_from_whitelist HTTP/1.1" 200 -
+2026-01-13 17:20:17,466 - INFO - 127.0.0.1 - - [13/Jan/2026 17:20:17] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 17:20:24,127 - INFO - 127.0.0.1 - - [13/Jan/2026 17:20:24] "GET / HTTP/1.1" 200 -
+2026-01-13 17:20:47,708 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.110, MAC=de:7c:bc:60:05:d8, порт=9100
+2026-01-13 17:21:02,855 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.206, MAC=5e:97:a9:4f:53:f6, порт=515
+2026-01-13 17:21:08,895 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.248, MAC=d0:0e:f4:82:0b:40, порт=9100
+2026-01-13 17:21:20,999 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.105, MAC=71:8d:69:ea:8a:2b, порт=631
+2026-01-13 17:21:24,031 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.130, MAC=a6:b1:a4:28:d4:9d, порт=515
+2026-01-13 17:25:29,922 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 17:25:29,922 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 17:31:24,556 - INFO - NOTIFICATION: Тестовое уведомление системы
+2026-01-13 17:36:37,939 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 17:36:37,939 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 17:36:46,434 - INFO - NOTIFICATION: Тестовое уведомление системы
+2026-01-13 17:37:41,836 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Неизвестный ноутбук (127.0.0.200)
+2026-01-13 17:37:43,846 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Смартфон гостя (127.0.0.201)
+2026-01-13 17:37:45,855 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: Неизвестное устройство (127.0.0.202)
+2026-01-13 17:39:23,212 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 17:39:23,212 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 17:39:29,628 - INFO - NOTIFICATION: Тестовое уведомление системы
+2026-01-13 17:40:16,172 - INFO - 127.0.0.1 - - [13/Jan/2026 17:40:16] "GET / HTTP/1.1" 200 -
+2026-01-13 17:40:19,084 - INFO - 127.0.0.1 - - [13/Jan/2026 17:40:19] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 17:40:23,085 - INFO - 127.0.0.1 - - [13/Jan/2026 17:40:23] "GET /allowed HTTP/1.1" 200 -
+2026-01-13 17:40:30,539 - INFO - 127.0.0.1 - - [13/Jan/2026 17:40:30] "GET /pending HTTP/1.1" 200 -
+2026-01-13 17:40:31,834 - INFO - 127.0.0.1 - - [13/Jan/2026 17:40:31] "GET / HTTP/1.1" 200 -
+2026-01-13 17:40:33,200 - INFO - 127.0.0.1 - - [13/Jan/2026 17:40:33] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 17:40:37,837 - INFO - 127.0.0.1 - - [13/Jan/2026 17:40:37] "GET /stats HTTP/1.1" 200 -
+2026-01-13 17:40:39,896 - INFO - 127.0.0.1 - - [13/Jan/2026 17:40:39] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 17:40:42,666 - INFO - 127.0.0.1 - - [13/Jan/2026 17:40:42] "GET /pending HTTP/1.1" 200 -
+2026-01-13 17:40:57,819 - INFO - 127.0.0.1 - - [13/Jan/2026 17:40:57] "GET / HTTP/1.1" 200 -
+2026-01-13 17:40:59,238 - INFO - 127.0.0.1 - - [13/Jan/2026 17:40:59] "GET /pending HTTP/1.1" 200 -
+2026-01-13 17:41:02,680 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.118, MAC=9b:6c:0a:13:e2:76, порт=631
+2026-01-13 17:41:08,723 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=ee:c9:d2:89:3b:13, порт=631
+2026-01-13 17:48:18,192 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 17:48:18,192 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 17:48:38,722 - INFO - 127.0.0.1 - - [13/Jan/2026 17:48:38] "GET / HTTP/1.1" 200 -
+2026-01-13 17:48:40,213 - INFO - 127.0.0.1 - - [13/Jan/2026 17:48:40] "GET /pending HTTP/1.1" 200 -
+2026-01-13 17:48:42,066 - INFO - 127.0.0.1 - - [13/Jan/2026 17:48:42] "POST /api/allow_device HTTP/1.1" 200 -
+2026-01-13 17:48:46,682 - INFO - 127.0.0.1 - - [13/Jan/2026 17:48:46] "GET /pending HTTP/1.1" 200 -
+2026-01-13 17:48:46,770 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.111, MAC=9d:d6:50:e8:e4:b1, порт=631
+2026-01-13 17:48:49,418 - INFO - 127.0.0.1 - - [13/Jan/2026 17:48:49] "GET /allowed HTTP/1.1" 200 -
+2026-01-13 17:48:49,805 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.147, MAC=da:9d:f8:c2:56:87, порт=9100
+2026-01-13 17:48:55,846 - INFO - 127.0.0.1 - - [13/Jan/2026 17:48:55] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 17:48:58,891 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.156, MAC=0f:58:f0:a9:9b:4d, порт=515
+2026-01-13 17:49:00,001 - INFO - 127.0.0.1 - - [13/Jan/2026 17:49:00] "GET /allowed HTTP/1.1" 200 -
+2026-01-13 17:49:01,873 - INFO - 127.0.0.1 - - [13/Jan/2026 17:49:01] "GET / HTTP/1.1" 200 -
+2026-01-13 17:49:03,190 - INFO - 127.0.0.1 - - [13/Jan/2026 17:49:03] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 17:49:32,199 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=b2:e7:d5:90:e9:6e, порт=631
+2026-01-13 17:49:35,237 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.137, MAC=f0:9c:e1:72:34:7a, порт=9100
+2026-01-13 17:49:41,309 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.222, MAC=e9:61:2b:59:47:bb, порт=9100
+2026-01-13 17:49:44,337 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.153, MAC=e9:6f:f8:7c:4a:ec, порт=515
+2026-01-13 17:49:53,405 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.133, MAC=83:2f:f9:ca:10:e7, порт=631
+2026-01-13 17:49:56,434 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.240, MAC=5e:63:28:5f:2e:c6, порт=9100
+2026-01-13 17:50:17,646 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.202, MAC=6a:29:94:34:68:16, порт=9100
+2026-01-13 17:50:20,669 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.173, MAC=6d:d1:9a:30:d9:6d, порт=631
+2026-01-13 17:50:23,711 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.171, MAC=97:03:f0:b1:7c:b4, порт=515
+2026-01-13 17:50:32,821 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.151, MAC=8b:38:fd:75:85:e1, порт=515
+2026-01-13 17:50:35,847 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.150, MAC=2e:75:86:0f:44:26, порт=631
+2026-01-13 17:50:50,987 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.159, MAC=bb:84:34:08:34:92, порт=9100
+2026-01-13 17:51:03,103 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.121, MAC=b8:a7:8e:47:f5:96, порт=9100
+2026-01-13 17:51:09,162 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.163, MAC=8a:db:72:c0:eb:30, порт=9100
+2026-01-13 17:51:15,205 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.246, MAC=f5:ec:a0:06:fd:79, порт=515
+2026-01-13 17:51:30,334 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.123, MAC=ea:0a:13:cb:ad:51, порт=631
+2026-01-13 17:52:52,262 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 17:52:52,262 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 17:53:00,943 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.174, MAC=cb:cb:e1:e6:8d:df, порт=515
+2026-01-13 17:53:03,964 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.217, MAC=1a:a4:72:5f:7a:51, порт=631
+2026-01-13 17:53:04,560 - INFO - 127.0.0.1 - - [13/Jan/2026 17:53:04] "GET / HTTP/1.1" 200 -
+2026-01-13 17:53:06,066 - INFO - 127.0.0.1 - - [13/Jan/2026 17:53:06] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 17:53:09,399 - INFO - 127.0.0.1 - - [13/Jan/2026 17:53:09] "POST /api/remove_from_whitelist HTTP/1.1" 200 -
+2026-01-13 17:53:10,375 - INFO - 127.0.0.1 - - [13/Jan/2026 17:53:10] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 17:53:12,637 - INFO - 127.0.0.1 - - [13/Jan/2026 17:53:12] "GET /pending HTTP/1.1" 200 -
+2026-01-13 17:53:15,063 - INFO - 127.0.0.1 - - [13/Jan/2026 17:53:15] "POST /api/block_device HTTP/1.1" 200 -
+2026-01-13 17:53:15,827 - INFO - 127.0.0.1 - - [13/Jan/2026 17:53:15] "GET /pending HTTP/1.1" 200 -
+2026-01-13 17:53:18,373 - INFO - 127.0.0.1 - - [13/Jan/2026 17:53:18] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 17:53:21,483 - INFO - 127.0.0.1 - - [13/Jan/2026 17:53:21] "[33mPOST /api/unblock_ip HTTP/1.1[0m" 404 -
+2026-01-13 17:53:25,178 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.201, MAC=77:a0:25:f2:b3:26, порт=631
+2026-01-13 17:53:25,687 - INFO - 127.0.0.1 - - [13/Jan/2026 17:53:25] "[33mPOST /api/unblock_ip HTTP/1.1[0m" 404 -
+2026-01-13 17:53:30,847 - INFO - 127.0.0.1 - - [13/Jan/2026 17:53:30] "[33mPOST /api/unblock_ip HTTP/1.1[0m" 404 -
+2026-01-13 17:53:35,009 - INFO - 127.0.0.1 - - [13/Jan/2026 17:53:35] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 17:53:39,108 - INFO - 127.0.0.1 - - [13/Jan/2026 17:53:39] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 17:53:55,468 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.131, MAC=e6:fb:15:bf:2f:f2, порт=631
+2026-01-13 17:54:07,560 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.109, MAC=23:6d:5f:b6:28:cd, порт=515
+2026-01-13 17:54:10,581 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.219, MAC=31:a9:38:5e:1c:6b, порт=9100
+2026-01-13 17:54:28,785 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.118, MAC=ea:8c:2e:ab:c4:6e, порт=631
+2026-01-13 17:54:37,874 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.152, MAC=59:6f:24:1e:6d:09, порт=515
+2026-01-13 17:54:46,968 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.103, MAC=54:51:4a:0f:bf:4a, порт=515
+2026-01-13 17:55:08,205 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.145, MAC=b6:67:2c:6e:5b:88, порт=515
+2026-01-13 17:55:14,262 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.212, MAC=24:83:20:f7:1f:a7, порт=631
+2026-01-13 17:55:44,523 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.149, MAC=41:a3:6e:e6:a5:50, порт=9100
+2026-01-13 17:56:08,745 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.127, MAC=53:9c:7e:7a:68:03, порт=515
+2026-01-13 17:56:14,819 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.106, MAC=b5:d2:e1:8d:b3:6c, порт=515
+2026-01-13 17:56:17,850 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.169, MAC=23:a1:19:8b:f1:36, порт=515
+2026-01-13 17:56:20,865 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.188, MAC=91:35:f2:1f:e1:25, порт=515
+2026-01-13 17:56:35,984 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.186, MAC=ea:12:c6:a3:02:a4, порт=631
+2026-01-13 17:56:42,042 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.182, MAC=30:09:88:13:b0:8b, порт=631
+2026-01-13 17:57:21,413 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.206, MAC=a0:90:e0:6e:d2:a5, порт=631
+2026-01-13 17:57:39,565 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.194, MAC=61:fc:01:61:e5:29, порт=9100
+2026-01-13 17:58:06,809 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.133, MAC=f9:cf:36:00:48:dd, порт=9100
+2026-01-13 17:58:09,826 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.173, MAC=68:bc:43:c9:79:a2, порт=9100
+2026-01-13 17:58:18,920 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.222, MAC=5c:4b:af:3c:2a:85, порт=515
+2026-01-13 17:58:31,024 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.187, MAC=ed:08:46:eb:f5:9a, порт=9100
+2026-01-13 17:58:52,210 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.210, MAC=5e:af:d2:6e:97:a2, порт=9100
+2026-01-13 17:59:01,447 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 17:59:01,447 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 17:59:13,331 - INFO - 127.0.0.1 - - [13/Jan/2026 17:59:13] "GET / HTTP/1.1" 200 -
+2026-01-13 17:59:13,390 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.118, MAC=98:62:cf:30:20:61, порт=631
+2026-01-13 17:59:15,936 - INFO - 127.0.0.1 - - [13/Jan/2026 17:59:15] "GET /pending HTTP/1.1" 200 -
+2026-01-13 17:59:18,114 - INFO - 127.0.0.1 - - [13/Jan/2026 17:59:18] "POST /api/block_device HTTP/1.1" 200 -
+2026-01-13 17:59:19,070 - INFO - 127.0.0.1 - - [13/Jan/2026 17:59:19] "GET /pending HTTP/1.1" 200 -
+2026-01-13 17:59:21,350 - INFO - 127.0.0.1 - - [13/Jan/2026 17:59:21] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 17:59:23,976 - INFO - 127.0.0.1 - - [13/Jan/2026 17:59:23] "[33mPOST /api/unblock_ip HTTP/1.1[0m" 404 -
+2026-01-13 17:59:25,511 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.171, MAC=8e:99:10:7f:75:48, порт=9100
+2026-01-13 17:59:27,289 - INFO - 127.0.0.1 - - [13/Jan/2026 17:59:27] "[33mPOST /api/unblock_ip HTTP/1.1[0m" 404 -
+2026-01-13 17:59:31,577 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.148, MAC=c7:41:22:67:66:4b, порт=631
+2026-01-13 18:00:10,924 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.105, MAC=6e:d7:43:fa:15:60, порт=515
+2026-01-13 18:00:16,729 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 18:00:16,729 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 18:00:24,420 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.120, MAC=47:5c:f9:67:5a:14, порт=9100
+2026-01-13 18:00:25,748 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:25] "GET / HTTP/1.1" 200 -
+2026-01-13 18:00:27,697 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:27] "GET /pending HTTP/1.1" 200 -
+2026-01-13 18:00:30,374 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:30] "POST /api/allow_device HTTP/1.1" 200 -
+2026-01-13 18:00:31,308 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:31] "GET /pending HTTP/1.1" 200 -
+2026-01-13 18:00:33,747 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:33] "[33mPOST /api/block_device HTTP/1.1[0m" 404 -
+2026-01-13 18:00:36,745 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:36] "[33mPOST /api/block_device HTTP/1.1[0m" 404 -
+2026-01-13 18:00:39,960 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:39] "[33mPOST /api/block_device HTTP/1.1[0m" 404 -
+2026-01-13 18:00:42,787 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:42] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 18:00:45,545 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:45] "POST /api/remove_from_whitelist HTTP/1.1" 200 -
+2026-01-13 18:00:46,231 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:46] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 18:00:48,270 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:48] "GET / HTTP/1.1" 200 -
+2026-01-13 18:00:48,651 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.219, MAC=ea:e3:3b:f7:c1:dc, порт=9100
+2026-01-13 18:00:49,629 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:49] "GET /pending HTTP/1.1" 200 -
+2026-01-13 18:00:51,673 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.117, MAC=45:54:20:15:9c:61, порт=9100
+2026-01-13 18:00:52,099 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:52] "POST /api/allow_device HTTP/1.1" 200 -
+2026-01-13 18:00:53,005 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:53] "GET /pending HTTP/1.1" 200 -
+2026-01-13 18:00:54,714 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.191, MAC=e0:88:22:dd:22:92, порт=515
+2026-01-13 18:00:55,402 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:55] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 18:00:57,710 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:57] "POST /api/remove_from_whitelist HTTP/1.1" 200 -
+2026-01-13 18:00:58,352 - INFO - 127.0.0.1 - - [13/Jan/2026 18:00:58] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 18:01:00,132 - INFO - 127.0.0.1 - - [13/Jan/2026 18:01:00] "GET /pending HTTP/1.1" 200 -
+2026-01-13 18:01:02,522 - INFO - 127.0.0.1 - - [13/Jan/2026 18:01:02] "[33mPOST /api/block_device HTTP/1.1[0m" 404 -
+2026-01-13 18:01:05,968 - INFO - 127.0.0.1 - - [13/Jan/2026 18:01:05] "[33mPOST /api/block_device HTTP/1.1[0m" 404 -
+2026-01-13 18:01:09,918 - INFO - 127.0.0.1 - - [13/Jan/2026 18:01:09] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 18:01:12,884 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.231, MAC=c7:17:ad:fd:c3:e0, порт=631
+2026-01-13 18:01:13,361 - INFO - 127.0.0.1 - - [13/Jan/2026 18:01:13] "[33mPOST /api/unblock_ip HTTP/1.1[0m" 404 -
+2026-01-13 18:01:15,912 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.209, MAC=c0:01:f4:0b:34:b6, порт=9100
+2026-01-13 18:01:31,048 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.115, MAC=60:40:23:f5:f6:f8, порт=9100
+2026-01-13 18:01:46,180 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.207, MAC=b8:a9:a3:51:45:10, порт=9100
+2026-01-13 18:02:01,320 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.169, MAC=f8:3b:f6:c3:e5:e4, порт=631
+2026-01-13 18:02:04,351 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.111, MAC=a3:3c:d5:63:d8:58, порт=515
+2026-01-13 18:02:07,373 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.250, MAC=7f:e2:9d:d6:bf:68, порт=9100
+2026-01-13 18:02:10,401 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.130, MAC=4a:8c:74:96:7f:fe, порт=9100
+2026-01-13 18:02:55,828 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.148, MAC=1d:e3:a0:75:cf:08, порт=9100
+2026-01-13 18:03:01,883 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.172, MAC=4b:77:70:38:cd:3a, порт=631
+2026-01-13 18:03:04,912 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.124, MAC=f1:d5:52:0e:75:a3, порт=9100
+2026-01-13 18:03:10,977 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.162, MAC=8c:46:16:72:a3:f8, порт=631
+2026-01-13 18:03:13,999 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.236, MAC=5a:48:83:30:cf:8c, порт=515
+2026-01-13 18:03:35,186 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.192, MAC=94:6b:93:ca:5e:3b, порт=515
+2026-01-13 18:03:41,238 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.153, MAC=5f:38:50:08:8b:b9, порт=515
+2026-01-13 18:03:59,416 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.133, MAC=9c:3d:d6:fb:fa:ae, порт=515
+2026-01-13 18:04:02,440 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.194, MAC=b5:8e:18:f1:5e:77, порт=515
+2026-01-13 18:04:11,536 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.152, MAC=7d:a1:c2:55:18:21, порт=631
+2026-01-13 18:04:18,042 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 18:04:18,042 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 18:04:22,727 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.136, MAC=43:b1:bd:b7:26:83, порт=9100
+2026-01-13 18:04:25,748 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.186, MAC=a9:6c:c4:30:73:ed, порт=515
+2026-01-13 18:04:27,132 - INFO - 127.0.0.1 - - [13/Jan/2026 18:04:27] "GET / HTTP/1.1" 200 -
+2026-01-13 18:04:30,119 - INFO - 127.0.0.1 - - [13/Jan/2026 18:04:30] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 18:04:31,812 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.116, MAC=2f:79:98:9a:80:2e, порт=631
+2026-01-13 18:04:33,145 - INFO - 127.0.0.1 - - [13/Jan/2026 18:04:33] "GET /pending HTTP/1.1" 200 -
+2026-01-13 18:04:34,830 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.143, MAC=b5:f9:ae:bd:b2:35, порт=515
+2026-01-13 18:04:35,619 - INFO - 127.0.0.1 - - [13/Jan/2026 18:04:35] "POST /api/allow_device HTTP/1.1" 200 -
+2026-01-13 18:04:37,478 - INFO - 127.0.0.1 - - [13/Jan/2026 18:04:37] "GET /pending HTTP/1.1" 200 -
+2026-01-13 18:04:37,861 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.127, MAC=a5:c6:58:15:0a:4e, порт=515
+2026-01-13 18:04:40,412 - INFO - 127.0.0.1 - - [13/Jan/2026 18:04:40] "[33mPOST /api/block_device HTTP/1.1[0m" 404 -
+2026-01-13 18:04:45,285 - INFO - 127.0.0.1 - - [13/Jan/2026 18:04:45] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 18:04:48,084 - INFO - 127.0.0.1 - - [13/Jan/2026 18:04:48] "GET /pending HTTP/1.1" 200 -
+2026-01-13 18:04:49,991 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.101, MAC=11:22:33:44:55:66, порт=515
+2026-01-13 18:04:50,008 - INFO - 127.0.0.1 - - [13/Jan/2026 18:04:50] "POST /api/allow_device HTTP/1.1" 200 -
+2026-01-13 18:04:50,653 - INFO - 127.0.0.1 - - [13/Jan/2026 18:04:50] "GET /pending HTTP/1.1" 200 -
+2026-01-13 18:04:57,151 - INFO - 127.0.0.1 - - [13/Jan/2026 18:04:57] "GET / HTTP/1.1" 200 -
+2026-01-13 18:04:57,996 - INFO - 127.0.0.1 - - [13/Jan/2026 18:04:57] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 18:04:59,072 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.221, MAC=44:85:77:77:fb:c3, порт=9100
+2026-01-13 18:05:01,661 - INFO - 127.0.0.1 - - [13/Jan/2026 18:05:01] "POST /api/remove_from_whitelist HTTP/1.1" 200 -
+2026-01-13 18:05:02,441 - INFO - 127.0.0.1 - - [13/Jan/2026 18:05:02] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 18:05:07,594 - INFO - 127.0.0.1 - - [13/Jan/2026 18:05:07] "GET / HTTP/1.1" 200 -
+2026-01-13 18:05:08,723 - INFO - 127.0.0.1 - - [13/Jan/2026 18:05:08] "GET /logs HTTP/1.1" 200 -
+2026-01-13 18:05:10,451 - INFO - 127.0.0.1 - - [13/Jan/2026 18:05:10] "GET / HTTP/1.1" 200 -
+2026-01-13 18:05:11,748 - INFO - 127.0.0.1 - - [13/Jan/2026 18:05:11] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 18:05:13,742 - INFO - 127.0.0.1 - - [13/Jan/2026 18:05:13] "[33mPOST /api/unblock_ip HTTP/1.1[0m" 404 -
+2026-01-13 18:05:14,213 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.241, MAC=1e:21:66:c2:06:9d, порт=515
+2026-01-13 18:05:16,784 - INFO - 127.0.0.1 - - [13/Jan/2026 18:05:16] "[33mPOST /api/unblock_ip HTTP/1.1[0m" 404 -
+2026-01-13 18:05:19,508 - INFO - 127.0.0.1 - - [13/Jan/2026 18:05:19] "GET / HTTP/1.1" 200 -
+2026-01-13 18:05:20,273 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.243, MAC=6a:14:27:77:a5:c4, порт=515
+2026-01-13 18:15:26,539 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-13 18:15:26,540 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-13 18:15:31,807 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.140, MAC=07:0f:2d:12:fd:dd, порт=515
+2026-01-13 18:15:37,876 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.126, MAC=3e:49:58:47:3e:26, порт=631
+2026-01-13 18:15:38,537 - INFO - 127.0.0.1 - - [13/Jan/2026 18:15:38] "GET / HTTP/1.1" 200 -
+2026-01-13 18:15:39,744 - INFO - 127.0.0.1 - - [13/Jan/2026 18:15:39] "GET /pending HTTP/1.1" 200 -
+2026-01-13 18:15:42,451 - INFO - 127.0.0.1 - - [13/Jan/2026 18:15:42] "POST /api/block_device HTTP/1.1" 200 -
+2026-01-13 18:15:43,929 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.107, MAC=4c:4d:6e:51:c5:42, порт=515
+2026-01-13 18:15:43,973 - INFO - 127.0.0.1 - - [13/Jan/2026 18:15:43] "GET /pending HTTP/1.1" 200 -
+2026-01-13 18:15:45,712 - INFO - 127.0.0.1 - - [13/Jan/2026 18:15:45] "POST /api/block_device HTTP/1.1" 200 -
+2026-01-13 18:15:46,262 - INFO - 127.0.0.1 - - [13/Jan/2026 18:15:46] "GET /pending HTTP/1.1" 200 -
+2026-01-13 18:15:46,951 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.247, MAC=3f:bc:27:d7:11:f6, порт=515
+2026-01-13 18:15:48,238 - INFO - 127.0.0.1 - - [13/Jan/2026 18:15:48] "POST /api/allow_device HTTP/1.1" 200 -
+2026-01-13 18:15:48,947 - INFO - 127.0.0.1 - - [13/Jan/2026 18:15:48] "GET /pending HTTP/1.1" 200 -
+2026-01-13 18:15:51,433 - INFO - 127.0.0.1 - - [13/Jan/2026 18:15:51] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 18:15:54,568 - INFO - 127.0.0.1 - - [13/Jan/2026 18:15:54] "POST /api/remove_from_whitelist HTTP/1.1" 200 -
+2026-01-13 18:15:55,103 - INFO - 127.0.0.1 - - [13/Jan/2026 18:15:55] "GET /whitelist HTTP/1.1" 200 -
+2026-01-13 18:15:56,741 - INFO - 127.0.0.1 - - [13/Jan/2026 18:15:56] "GET / HTTP/1.1" 200 -
+2026-01-13 18:15:57,859 - INFO - 127.0.0.1 - - [13/Jan/2026 18:15:57] "GET /logs HTTP/1.1" 200 -
+2026-01-13 18:15:59,063 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.170, MAC=dc:90:9b:48:04:a0, порт=515
+2026-01-13 18:16:02,084 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.149, MAC=90:e3:2f:3f:90:fe, порт=9100
+2026-01-13 18:16:08,147 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.197, MAC=7c:f9:70:7a:a2:14, порт=631
+2026-01-13 18:16:08,596 - INFO - 127.0.0.1 - - [13/Jan/2026 18:16:08] "GET / HTTP/1.1" 200 -
+2026-01-13 18:16:10,106 - INFO - 127.0.0.1 - - [13/Jan/2026 18:16:10] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 18:16:12,377 - INFO - 127.0.0.1 - - [13/Jan/2026 18:16:12] "POST /api/unblock_ip HTTP/1.1" 200 -
+2026-01-13 18:16:13,084 - INFO - 127.0.0.1 - - [13/Jan/2026 18:16:13] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 18:16:14,205 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.181, MAC=2e:82:5b:2f:68:56, порт=9100
+2026-01-13 18:16:15,513 - INFO - 127.0.0.1 - - [13/Jan/2026 18:16:15] "POST /api/unblock_ip HTTP/1.1" 200 -
+2026-01-13 18:16:16,884 - INFO - 127.0.0.1 - - [13/Jan/2026 18:16:16] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 18:16:18,684 - INFO - 127.0.0.1 - - [13/Jan/2026 18:16:18] "POST /api/unblock_ip HTTP/1.1" 200 -
+2026-01-13 18:16:19,312 - INFO - 127.0.0.1 - - [13/Jan/2026 18:16:19] "GET /firewall HTTP/1.1" 200 -
+2026-01-13 18:16:21,334 - INFO - 127.0.0.1 - - [13/Jan/2026 18:16:21] "POST /api/unblock_ip HTTP/1.1" 200 -
+2026-01-13 18:16:21,713 - INFO - 127.0.0.1 - - [13/Jan/2026 18:16:21] "GET /firewall HTTP/1.1" 200 -
+2026-01-14 13:12:15,197 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.133.143.247:5000
+2026-01-14 13:12:15,198 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 13:12:57,301 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.133.143.247:5000
+2026-01-14 13:12:57,301 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 13:14:04,403 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.133.143.177, MAC=2d:bb:5f:44:fa:9f, порт=631
+2026-01-14 13:14:19,533 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.133.143.206, MAC=59:02:3c:e8:b4:c1, порт=515
+2026-01-14 13:14:31,622 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.133.143.109, MAC=d0:4f:12:91:ab:4c, порт=9100
+2026-01-14 13:14:34,647 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.133.143.216, MAC=ad:08:16:fd:65:ba, порт=631
+2026-01-14 13:14:40,689 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.133.143.198, MAC=52:aa:b2:01:0b:1b, порт=515
+2026-01-14 13:14:49,760 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.133.143.246, MAC=a1:ba:0e:01:bd:a5, порт=9100
+2026-01-14 13:14:58,814 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.133.143.129, MAC=df:9f:c8:ef:d5:f9, порт=631
+2026-01-14 13:15:01,829 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.133.143.179, MAC=d0:2a:2c:1f:a8:e3, порт=515
+2026-01-14 13:15:10,882 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.133.143.183, MAC=84:cb:f0:da:70:11, порт=515
+2026-01-14 13:15:22,968 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.133.143.139, MAC=95:d2:1c:3c:f1:b7, порт=515
+2026-01-14 13:15:29,012 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.133.143.230, MAC=f1:56:19:e0:32:62, порт=9100
+2026-01-14 13:17:40,802 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.133.143.247:5000
+2026-01-14 13:17:40,802 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 13:17:50,555 - INFO - 127.0.0.1 - - [14/Jan/2026 13:17:50] "GET / HTTP/1.1" 200 -
+2026-01-14 13:17:52,376 - INFO - 127.0.0.1 - - [14/Jan/2026 13:17:52] "GET /firewall HTTP/1.1" 200 -
+2026-01-14 13:17:58,086 - INFO - 127.0.0.1 - - [14/Jan/2026 13:17:58] "GET /whitelist HTTP/1.1" 200 -
+2026-01-14 13:18:04,996 - INFO - 127.0.0.1 - - [14/Jan/2026 13:18:04] "GET /whitelist HTTP/1.1" 200 -
+2026-01-14 13:18:08,065 - INFO - 127.0.0.1 - - [14/Jan/2026 13:18:08] "GET /pending HTTP/1.1" 200 -
+2026-01-14 13:18:22,626 - INFO - 127.0.0.1 - - [14/Jan/2026 13:18:22] "GET /whitelist HTTP/1.1" 200 -
+2026-01-14 13:20:20,000 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.133.143.206, MAC=51:44:90:d4:89:b8, порт=515
+2026-01-14 13:20:23,018 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.133.143.109, MAC=98:f5:a2:56:6f:9c, порт=515
+2026-01-14 18:57:30,604 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 18:57:30,604 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 18:57:42,074 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.214, MAC=d2:2e:84:12:11:ed, порт=9100
+2026-01-14 18:57:45,106 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.227, MAC=7d:66:43:92:a8:91, порт=515
+2026-01-14 18:58:00,261 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.146, MAC=1c:c4:dd:9e:ca:b2, порт=631
+2026-01-14 18:58:03,281 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.190, MAC=7b:eb:2c:1a:a4:e7, порт=631
+2026-01-14 18:58:05,542 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=127.0.0.1, MAC=00:00:00:00:00:00, порт=631
+2026-01-14 18:58:15,397 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.216, MAC=11:74:87:27:99:c7, порт=9100
+2026-01-14 18:58:18,437 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.118, MAC=26:49:b6:d1:e7:92, порт=631
+2026-01-14 18:58:21,456 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.212, MAC=f2:f1:9a:db:42:3e, порт=9100
+2026-01-14 18:58:24,484 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.119, MAC=7b:c2:51:cb:ac:f3, порт=9100
+2026-01-14 18:58:36,593 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.108, MAC=c3:c5:ac:dc:f2:68, порт=9100
+2026-01-14 18:58:39,625 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.120, MAC=a8:3e:22:a0:e9:40, порт=9100
+2026-01-14 18:58:42,661 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.110, MAC=32:8e:22:d3:ea:9c, порт=515
+2026-01-14 18:58:51,737 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.125, MAC=79:ae:14:dc:b3:91, порт=9100
+2026-01-14 18:59:22,015 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.197, MAC=57:30:9f:8f:6f:2c, порт=9100
+2026-01-14 18:59:34,128 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.208, MAC=1a:23:74:c4:12:37, порт=9100
+2026-01-14 19:00:21,424 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 19:00:21,424 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 19:00:44,617 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.241, MAC=ec:8f:74:73:c2:d9, порт=9100
+2026-01-14 19:00:47,638 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.111, MAC=c1:7f:b9:fe:8e:04, порт=9100
+2026-01-14 19:00:56,731 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.122, MAC=52:6b:3a:17:40:95, порт=631
+2026-01-14 19:01:08,849 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.237, MAC=99:4e:ea:77:85:2d, порт=515
+2026-01-14 19:01:20,978 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.100, MAC=8a:43:d5:af:2e:a7, порт=631
+2026-01-14 19:05:59,369 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 19:05:59,370 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 19:06:07,056 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.142, MAC=29:1d:cb:69:f3:ac, порт=631
+2026-01-14 19:06:28,241 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.223, MAC=ef:79:17:6b:51:c8, порт=515
+2026-01-14 19:06:34,305 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.131, MAC=8c:5e:19:de:64:b0, порт=631
+2026-01-14 19:06:40,358 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.162, MAC=28:42:10:7f:16:1d, порт=9100
+2026-01-14 19:06:55,502 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.107, MAC=de:f4:8f:d9:32:aa, порт=9100
+2026-01-14 19:07:07,611 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.212, MAC=14:ae:b7:3e:29:2a, порт=631
+2026-01-14 19:07:10,628 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.232, MAC=98:6c:30:3c:73:2d, порт=515
+2026-01-14 19:07:16,673 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.129, MAC=41:66:c3:ab:df:67, порт=515
+2026-01-14 19:07:31,792 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.187, MAC=97:61:b3:03:80:7d, порт=515
+2026-01-14 19:07:34,819 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.208, MAC=f2:4c:7c:19:35:8d, порт=9100
+2026-01-14 19:07:37,848 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.209, MAC=cc:0a:82:68:a5:f5, порт=631
+2026-01-14 19:07:52,998 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.203, MAC=bf:74:22:d9:95:5b, порт=515
+2026-01-14 19:07:56,029 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.241, MAC=cd:a0:0a:2a:cb:e2, порт=631
+2026-01-14 19:08:08,159 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.227, MAC=6e:05:46:d1:b5:f1, порт=631
+2026-01-14 19:08:11,183 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.235, MAC=c2:06:f5:f8:f1:b1, порт=9100
+2026-01-14 19:08:14,210 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.138, MAC=81:13:3a:1e:52:f7, порт=515
+2026-01-14 19:08:17,239 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.111, MAC=f3:36:2d:0a:36:3d, порт=631
+2026-01-14 19:08:20,254 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.239, MAC=9b:d5:dd:e1:4c:fc, порт=631
+2026-01-14 19:08:26,320 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.247, MAC=a9:ab:06:8e:fd:4a, порт=631
+2026-01-14 19:08:44,530 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.125, MAC=dd:ef:d3:5a:a4:d8, порт=631
+2026-01-14 19:08:56,643 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.159, MAC=71:64:69:af:d1:d1, порт=631
+2026-01-14 19:08:59,676 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.132, MAC=30:de:b2:f8:81:df, порт=9100
+2026-01-14 19:09:17,825 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.207, MAC=1d:a7:c3:01:05:c9, порт=631
+2026-01-14 19:09:20,850 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.148, MAC=89:e5:04:09:bb:55, порт=9100
+2026-01-14 19:09:35,982 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.164, MAC=c6:ca:5b:87:a9:57, порт=515
+2026-01-14 19:09:39,022 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.167, MAC=ab:44:00:1f:c0:8c, порт=9100
+2026-01-14 19:09:45,097 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.115, MAC=75:11:04:7f:43:33, порт=515
+2026-01-14 19:09:48,124 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.246, MAC=d4:67:b6:e4:3f:c5, порт=631
+2026-01-14 19:09:51,148 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.122, MAC=e2:43:77:b1:cb:c0, порт=631
+2026-01-14 19:12:26,240 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 19:12:26,240 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 19:12:32,461 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.127, MAC=4f:a3:d2:0f:67:0a, порт=631
+2026-01-14 19:22:24,173 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 19:22:24,174 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 19:22:45,195 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.204, MAC=dc:11:6a:b9:c3:62, порт=631
+2026-01-14 19:22:51,258 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.177, MAC=26:59:57:f6:d0:10, порт=631
+2026-01-14 19:23:09,452 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.102, MAC=ac:2d:6b:9a:2a:73, порт=631
+2026-01-14 19:32:56,978 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 19:32:56,978 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 19:33:28,167 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.189, MAC=c6:7e:98:67:ea:fb, порт=631
+2026-01-14 19:33:49,344 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.236, MAC=be:a3:ed:57:7d:02, порт=631
+2026-01-14 19:33:52,376 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.242, MAC=36:51:0e:5a:e6:cb, порт=631
+2026-01-14 19:34:01,448 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.230, MAC=ed:10:f4:5c:d1:86, порт=631
+2026-01-14 19:34:55,923 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=192.168.1.198, MAC=ce:c6:ce:68:8e:6c, порт=631
+2026-01-14 20:05:28,704 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.15:5000
+2026-01-14 20:05:28,705 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-14 20:05:43,329 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.148, MAC=62:69:27:84:53:74, порт=631
+2026-01-14 20:05:59,067 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.126, MAC=6b:88:be:0f:24:8e, порт=631
+2026-01-14 20:06:14,801 - INFO - NOTIFICATION: НОВОЕ УСТРОЙСТВО: IP=10.0.0.216, MAC=3f:69:d0:40:9e:a6, порт=631
